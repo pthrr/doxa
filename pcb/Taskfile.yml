@@ -1,0 +1,91 @@
+version: "3"
+
+tasks:
+  default:
+    desc: List all tasks
+    silent: true
+    cmds:
+      - task --list-all
+
+  copy:
+    desc: Copy the boards from Ergogen, except those that KiCad has already saved
+    silent: true
+    cmds:
+      - mkdir -p boards
+      # Ergogen writes KiCad 5's file format, version 20171130; a board that KiCad has saved has a newer one
+      - for: [pcb_l, pcb_m, pcb_r]
+        cmd: |
+          if [ -e boards/{{.ITEM}}.kicad_pcb ] && ! grep -q '(version 20171130)' boards/{{.ITEM}}.kicad_pcb; then
+            echo "{{.ITEM}}: KiCad has saved this board, so it stays as it is"
+          else
+            cp ../ergogen_v4/board/pcbs/{{.ITEM}}.kicad_pcb boards/
+            echo "{{.ITEM}}: copied"
+          fi
+
+  check:
+    desc: Compare the boards with Ergogen's and run KiCad's design rule check
+    cmds:
+      - node scripts/check.mts
+
+  render:
+    desc: Draw the front of each board to render/
+    sources:
+      - boards/pcb_*.kicad_pcb
+    generates:
+      - render/pcb_l.png
+      - render/pcb_m.png
+      - render/pcb_r.png
+    env:
+      # Settings of its own, so that the user's do not change the pictures
+      KICAD_CONFIG_HOME: "{{.TASKFILE_DIR}}/.check/settings"
+    cmds:
+      - mkdir -p render
+      # KiCad reports every layer; only its errors matter here
+      - for: [pcb_l, pcb_m, pcb_r]
+        cmd: >-
+          kicad-cli pcb render --width 1200 --height 900 --zoom 0.95
+          --output render/{{.ITEM}}.png boards/{{.ITEM}}.kicad_pcb > /dev/null
+
+  export:
+    desc: Write the files for an order at JLCPCB to export/, once check passes
+    env:
+      KICAD_CONFIG_HOME: "{{.TASKFILE_DIR}}/.check/settings"
+    cmds:
+      - task: check
+      - node scripts/export.mts
+
+  lint:
+    desc: Check the lints; task ergogen:lint in the root checks the types
+    cmds:
+      - biome lint --error-on-warnings .
+
+  format:
+    desc: Format the Markdown, YAML and script files
+    cmds:
+      - biome format --write .
+      - prettier --write '**/*.md'
+
+  format:check:
+    desc: Check the formatting format writes
+    cmds:
+      - biome format .
+      - prettier --check '**/*.md'
+
+  pre:
+    desc: Lint and check the formatting; check joins once every track is drawn
+    cmds:
+      - task: lint
+      - task: format:check
+
+  test:
+    desc: Rerun check whenever KiCad saves a board or Ergogen's boards change
+    cmds:
+      - >-
+        watchexec --restart --exts kicad_pcb,kicad_pro,kicad_dru,mts
+        --watch boards --watch scripts --watch ../ergogen_v4/board/pcbs
+        -- task check
+
+  update:
+    desc: Bump the flake inputs, the only dependencies of this folder
+    cmds:
+      - nix flake update --flake ..

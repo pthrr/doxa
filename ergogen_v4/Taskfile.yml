@@ -1,0 +1,100 @@
+version: "3"
+
+tasks:
+  default:
+    desc: List all tasks
+    silent: true
+    cmds:
+      - task --list-all
+
+  install:
+    desc: Install the pinned Ergogen dependencies when they changed
+    sources:
+      - package.json
+      - pnpm-lock.yaml
+      - pnpm-workspace.yaml
+    generates:
+      - node_modules/.modules.yaml
+    cmds:
+      - pnpm install --frozen-lockfile
+
+  lint:
+    desc: Check the lints, and the types of the scripts in every folder
+    deps:
+      - install
+    sources:
+      - doxa/**/*
+      - scripts/*.mts
+      - ../case/scripts/*.mts
+      - ../pcb/scripts/*.mts
+      - ../firmware/scripts/*.mts
+      - ../biome.json
+      - tsconfig.json
+      - pnpm-lock.yaml
+    cmds:
+      - pnpm exec tsc
+      - biome lint --error-on-warnings .
+
+  build:
+    desc: Generate and verify all Ergogen outputs
+    deps:
+      - lint
+    sources:
+      - doxa/**/*
+      - package.json
+      - pnpm-lock.yaml
+      - scripts/verify.mts
+      - ../case/model/case.scad
+    generates:
+      - board/outlines/pcb_b.dxf
+      - board/pcbs/pcb_l.kicad_pcb
+      - board/pcbs/pcb_m.kicad_pcb
+      - board/pcbs/pcb_r.kicad_pcb
+    cmds:
+      - pnpm exec ergogen doxa -o board --debug
+      - node scripts/verify.mts
+
+  format:
+    desc: Format the Markdown, YAML and script files
+    cmds:
+      - biome format --write .
+      - prettier --write '**/*.md'
+
+  format:check:
+    desc: Check the formatting format writes
+    cmds:
+      - biome format .
+      - prettier --check '**/*.md'
+
+  pre:
+    desc: Lint, build, verify and check the formatting
+    cmds:
+      - task: build
+      - task: format:check
+
+  test:
+    desc: Rerun pre whenever the design, a script or the case changes
+    cmds:
+      - watchexec --restart --watch doxa --watch scripts --watch ../case/model -- task pre
+
+  render:
+    desc: Draw render/doxa.png, the front view of the keyboard
+    deps:
+      - build
+    sources:
+      - doxa/**/*
+      - scripts/render.mts
+      - pnpm-lock.yaml
+    generates:
+      - render/doxa.png
+    cmds:
+      - mkdir -p render
+      - node scripts/render.mts
+
+  update:
+    desc: Bump the flake inputs and every package to its newest version past the cool-off
+    cmds:
+      - nix flake update --flake ..
+      # @types/node stays on the major version of the Node in the flake
+      - pnpm update --latest '!@types/node'
+      - pnpm update @types/node

@@ -1,0 +1,104 @@
+version: "3"
+
+tasks:
+  default:
+    desc: List all tasks
+    silent: true
+    cmds:
+      - task --list-all
+
+  hinge:
+    desc: Find the joint between the boards in Ergogen's outlines
+    sources:
+      - ../ergogen_v4/board/outlines/pcb_l.dxf
+      - ../ergogen_v4/board/outlines/pcb_m.dxf
+      - ../ergogen_v4/board/outlines/holes_l.dxf
+      - ../ergogen_v4/board/pcbs/pcb_l.kicad_pcb
+      - scripts/hinge.mts
+    generates:
+      - build/hinge.scad
+    cmds:
+      - mkdir -p build
+      - node scripts/hinge.mts
+
+  lint:
+    desc: Check the lints; task ergogen:lint in the root checks the types
+    cmds:
+      - biome lint --error-on-warnings .
+
+  build:
+    desc: Write the 3D-printable parts left and right to build/, as .3mf and .stl
+    deps:
+      - hinge
+    sources:
+      - model/case.scad
+      - build/hinge.scad
+      - ../ergogen_v4/board/outlines/*.dxf
+    generates:
+      - build/left.3mf
+      - build/left.stl
+      - build/right.3mf
+      - build/right.stl
+    cmds:
+      - for: [left, right]
+        cmd: openscad --hardwarnings -D 'part="{{.ITEM}}"' --export-format=binstl -o build/{{.ITEM}}.stl model/case.scad
+      - for: [left, right]
+        cmd: openscad --hardwarnings -D 'part="{{.ITEM}}"' -o build/{{.ITEM}}.3mf model/case.scad
+
+  open:
+    desc: Open the case in OpenSCAD
+    deps:
+      - hinge
+    cmds:
+      - openscad model/case.scad
+
+  render:
+    desc: Draw render/case.png, the case with the boards, and render/parts.png, its parts without them
+    deps:
+      - hinge
+    sources:
+      - model/case.scad
+      - build/hinge.scad
+      - ../ergogen_v4/board/outlines/*.dxf
+    generates:
+      - render/case.png
+      - render/parts.png
+    cmds:
+      - mkdir -p render
+      - >-
+        openscad --hardwarnings --imgsize=2000,1000 --camera=0,-75,15,55,0,0,520
+        -o render/case.png model/case.scad
+      - >-
+        openscad --hardwarnings --imgsize=2000,1000 --camera=0,-75,15,15,0,0,560
+        -D apart=30 -o render/parts.png model/case.scad
+
+  format:
+    desc: Format the Markdown, YAML and script files
+    cmds:
+      - biome format --write .
+      - prettier --write '**/*.md'
+
+  format:check:
+    desc: Check the formatting format writes
+    cmds:
+      - biome format .
+      - prettier --check '**/*.md'
+
+  pre:
+    desc: Lint, build and check the formatting
+    cmds:
+      - task: lint
+      - task: build
+      - task: format:check
+
+  test:
+    desc: Rerun pre whenever the case or Ergogen's outlines change
+    cmds:
+      - >-
+        watchexec --restart --watch model --watch scripts --watch ../ergogen_v4/board
+        -- task pre
+
+  update:
+    desc: Bump the flake inputs, the only dependencies of this folder
+    cmds:
+      - nix flake update --flake ..

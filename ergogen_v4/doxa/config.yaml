@@ -1,0 +1,580 @@
+meta:
+  engine: 4.3.0
+  version: v1.0.0 # printed on the boards
+
+units:
+  kx: 19.05
+  ky: 19.05
+  p: 4
+  px: kx + p
+  py: ky + p
+  screwSize: 1.1
+  boardGap: 0.4 # between pcb_m and each half, covers 0.2 tolerance per edge
+points:
+  zones:
+    matrix:
+      key:
+        padding: 1ky
+        spread: 1kx
+      anchor:
+        shift: [100, -100]
+        rotate: -10
+      columns:
+        outer:
+          key:
+            stagger: 0
+            column_net: GPIO0
+            mirror.column_net: GPIO7
+        pinky:
+          key:
+            stagger: 2
+            column_net: GPIO1
+            mirror.column_net: GPIO8
+        ring:
+          key:
+            stagger: 2
+            column_net: GPIO2
+            mirror.column_net: GPIO9
+        middle:
+          key:
+            stagger: 2
+            column_net: GPIO3
+            mirror.column_net: GPIO10
+        index:
+          key:
+            stagger: -2
+            column_net: GPIO4
+            mirror.column_net: GPIO11
+        inner:
+          key:
+            stagger: 0
+            column_net: GPIO5
+            mirror.column_net: GPIO12
+          rows:
+            num.skip: true
+            top.skip: true
+      rows:
+        mod:
+          row_net: GPIO14
+        bottom:
+          row_net: GPIO15
+        home:
+          row_net: GPIO16
+        top:
+          row_net: GPIO17
+        num:
+          row_net: GPIO18
+    thumbfan:
+      anchor:
+        ref: matrix_inner_mod
+        shift: [kx, 0]
+      columns:
+        near:
+          key:
+            splay: -28
+            origin: [-0.5kx, -0.5ky]
+            column_net: GPIO6
+            mirror.column_net: GPIO13
+      rows:
+        thumb:
+          row_net: GPIO19
+
+    # single centered point on the top board edge (r=0), everything on pcb_m hangs off it.
+    # mirror_* points don't exist yet at this stage, so x is derived from the thumb key:
+    # the mirror axis is distance/2 away from it (see points.mirror below)
+    mid:
+      key:
+        name: mid
+        asym: source
+      anchor:
+        - ref: matrix_index_num # top board corner
+          shift: [0.5px, 0.5py]
+          affect: y
+        - ref: thumbfan_near_thumb
+          affect: x
+        - shift: [0.75kx, 0]
+      columns:
+        c:
+      rows:
+        r:
+    # wire holes on pcb_l/pcb_r, each one opposite its partner on pcb_m
+    conn:
+      anchor:
+        - ref: matrix_inner_home
+          shift: [0.5px, 0.5py]
+          rotate: # aim along the slanted board edge
+            ref: matrix_index_num
+            shift: [0.5px, 0.5py]
+        - shift: [-2.5, 0]
+      key:
+        padding: 2.52 # fits all 15 wires along the edge
+      columns:
+        pad:
+      rows:
+        c0:
+          row_net: GPIO0
+          mirror.row_net: GPIO7
+        c1:
+          row_net: GPIO1
+          mirror.row_net: GPIO8
+        c2:
+          row_net: GPIO2
+          mirror.row_net: GPIO9
+        c3:
+          row_net: GPIO3
+          mirror.row_net: GPIO10
+        c4:
+          row_net: GPIO4
+          mirror.row_net: GPIO11
+        c5:
+          row_net: GPIO5
+          mirror.row_net: GPIO12
+        c6:
+          row_net: GPIO6
+          mirror.row_net: GPIO13
+        r0:
+          row_net: GPIO14
+        r1:
+          row_net: GPIO15
+        r2:
+          row_net: GPIO16
+        r3:
+          row_net: GPIO17
+        r4:
+          row_net: GPIO18
+        r5:
+          row_net: GPIO19
+        power:
+          row_net: 5V
+        light:
+          row_net: LED
+    # wire holes on pcb_m, one column per side
+    connm:
+      anchor:
+        - ref: matrix_inner_home
+          shift: [0.5px, 0.5py]
+          rotate: # aim along the slanted board edge
+            ref: matrix_index_num
+            shift: [0.5px, 0.5py]
+        - shift: [2.5, 0]
+      key:
+        padding: 2.52 # fits all 15 wires along the edge
+      columns:
+        pad:
+      rows:
+        c0:
+          row_net: GPIO0
+          mirror.row_net: GPIO7
+        c1:
+          row_net: GPIO1
+          mirror.row_net: GPIO8
+        c2:
+          row_net: GPIO2
+          mirror.row_net: GPIO9
+        c3:
+          row_net: GPIO3
+          mirror.row_net: GPIO10
+        c4:
+          row_net: GPIO4
+          mirror.row_net: GPIO11
+        c5:
+          row_net: GPIO5
+          mirror.row_net: GPIO12
+        c6:
+          row_net: GPIO6
+          mirror.row_net: GPIO13
+        r0:
+          row_net: GPIO14
+        r1:
+          row_net: GPIO15
+        r2:
+          row_net: GPIO16
+        r3:
+          row_net: GPIO17
+        r4:
+          row_net: GPIO18
+        r5:
+          row_net: GPIO19
+        power:
+          row_net: 5V
+        light:
+          row_net: LED
+
+  mirror:
+    ref: thumbfan_near_thumb
+    distance: 1.5kx
+outlines:
+  raw:
+    - what: rectangle
+      where: /^(mirror_)?(matrix|thumbfan)_/
+      size: [px, py]
+  keys:
+    - what: rectangle
+      where: /^(mirror_)?(matrix|thumbfan)_/
+      bound: false
+      size: [kx-0.5, ky-0.5]
+  board:
+    - what: polygon
+      operation: stack
+      points:
+        - ref: matrix_outer_num
+          shift: [-0.5px, 0.5py]
+        - ref: matrix_middle_num
+          shift: [0, 0.5py]
+        - ref: matrix_index_num
+          shift: [0.5px, 0.5py]
+        - ref: mirror_matrix_index_num
+          shift: [0.5px, 0.5py]
+        - ref: mirror_matrix_middle_num
+          shift: [0, 0.5py]
+        - ref: mirror_matrix_outer_num
+          shift: [-0.5px, 0.5py]
+        - ref: mirror_matrix_outer_mod
+          shift: [-0.5px, -0.5py]
+        - ref: mirror_matrix_middle_mod
+          shift: [0, -0.5py-p/2]
+        - ref: mirror_matrix_inner_mod
+          shift: [0.5px, -0.5py]
+        - ref: mirror_thumbfan_near_thumb
+          shift: [0.5px, -0.5py+p/2-0.5]
+        - ref: thumbfan_near_thumb
+          shift: [0.5px, -0.5py+p/2-0.5]
+        - ref: matrix_inner_mod
+          shift: [0.5px, -0.5py]
+        - ref: matrix_middle_mod
+          shift: [0, -0.5py-p/2]
+        - ref: matrix_outer_mod
+          shift: [-0.5px, -0.5py]
+      fillet: 2
+  combo:
+    - name: board
+    - operation: subtract
+      name: keys
+  pcb_l:
+    - what: polygon
+      operation: stack
+      points:
+        - ref: matrix_outer_num
+          shift: [-0.5px, 0.5py]
+        - ref: matrix_middle_num
+          shift: [0, 0.5py]
+        - ref: matrix_index_num
+          shift: [0.5px, 0.5py]
+        - ref: matrix_inner_home
+          shift: [0.5px, 0.5py]
+        # 0.42 (not 0.45) keeps a 1.7mm gap to the mirrored half at this corner
+        - ref: thumbfan_near_thumb
+          shift: [0.42px, 0.42py]
+        - ref: thumbfan_near_thumb
+          shift: [0.5px, -0.5py+p/2-0.5]
+        - ref: matrix_inner_mod
+          shift: [0.5px, -0.5py]
+        - ref: matrix_middle_mod
+          shift: [0, -0.5py-p/2]
+        - ref: matrix_outer_mod
+          shift: [-0.5px, -0.5py]
+      fillet: 2
+  pcb_r:
+    - what: polygon
+      operation: stack
+      points:
+        - ref: mirror_matrix_outer_num
+          shift: [-0.5px, 0.5py]
+        - ref: mirror_matrix_middle_num
+          shift: [0, 0.5py]
+        - ref: mirror_matrix_index_num
+          shift: [0.5px, 0.5py]
+        - ref: mirror_matrix_inner_home
+          shift: [0.5px, 0.5py]
+        # 0.42 (not 0.45) keeps a 1.7mm gap to the mirrored half at this corner
+        - ref: mirror_thumbfan_near_thumb
+          shift: [0.42px, 0.42py]
+        - ref: mirror_thumbfan_near_thumb
+          shift: [0.5px, -0.5py+p/2-0.5]
+        - ref: mirror_matrix_inner_mod
+          shift: [0.5px, -0.5py]
+        - ref: mirror_matrix_middle_mod
+          shift: [0, -0.5py-p/2]
+        - ref: mirror_matrix_outer_mod
+          shift: [-0.5px, -0.5py]
+      fillet: 2
+  combo_l:
+    - name: pcb_l
+    - operation: subtract
+      name: keys
+  combo_r:
+    - name: pcb_r
+    - operation: subtract
+      name: keys
+  # everything below this line is cut off pcb_m and kept as the separate bottom piece pcb_b
+  cutter_b:
+    - what: rectangle
+      where:
+        ref: mid
+        shift: [0, -103]
+      size: [80, 60]
+  # the halves plus the gap pcb_m keeps to them
+  cutter_l:
+    - name: pcb_l
+      expand: boardGap
+  cutter_r:
+    - name: pcb_r
+      expand: boardGap
+  pcb_m:
+    - name: board
+    - operation: subtract
+      name: cutter_l
+    - operation: subtract
+      name: cutter_r
+    - operation: subtract
+      name: cutter_b
+  # subtract the halves last: they share edges with board, and the other order breaks the shape
+  pcb_b:
+    - name: board
+    - operation: intersect
+      name: cutter_b
+    - operation: subtract
+      name: pcb_l
+    - operation: subtract
+      name: pcb_r
+  combo_m:
+    - name: pcb_m
+    - operation: subtract
+      name: keys
+  holes_l:
+    - what: circle
+      radius: screwSize
+      where:
+        ref: matrix_outer_num
+        shift: [-0.4px, 0.4py]
+    - what: circle
+      radius: screwSize
+      where:
+        ref: matrix_outer_mod
+        shift: [-0.4px, -0.4py]
+    - what: circle
+      radius: screwSize
+      where:
+        ref: matrix_index_num
+        shift: [-8.5, 10] # behind the key, so that its standoff stays clear of pcb_m
+    - what: circle
+      radius: screwSize
+      where:
+        ref: matrix_inner_mod
+        shift: [0.4px, -0.4py]
+    - what: circle
+      radius: screwSize
+      where:
+        ref: matrix_middle_home
+        shift: [-0.5kx+0.4, -0.5ky] # widest spot between four switches
+  holes_r:
+    - what: circle
+      radius: screwSize
+      where:
+        ref: mirror_matrix_outer_num
+        shift: [-0.4px, 0.4py]
+    - what: circle
+      radius: screwSize
+      where:
+        ref: mirror_matrix_outer_mod
+        shift: [-0.4px, -0.4py]
+    - what: circle
+      radius: screwSize
+      where:
+        ref: mirror_matrix_index_num
+        shift: [-8.5, 10]
+    - what: circle
+      radius: screwSize
+      where:
+        ref: mirror_matrix_inner_mod
+        shift: [0.4px, -0.4py]
+    - what: circle
+      radius: screwSize
+      where:
+        ref: mirror_matrix_middle_home
+        shift: [-0.5kx+0.4, -0.5ky] # widest spot between four switches
+  holes_m:
+    - what: circle
+      radius: screwSize
+      where:
+        ref: mid
+        shift: [-16, -6]
+    - what: circle
+      radius: screwSize
+      where:
+        ref: mid
+        shift: [16, -6]
+    - what: circle
+      radius: screwSize
+      where:
+        ref: mid
+        shift: [-5, -59]
+    - what: circle
+      radius: screwSize
+      where:
+        ref: mid
+        shift: [5, -59]
+  mounting:
+    - name: holes_l
+    - operation: stack
+      name: holes_r
+    - operation: stack
+      name: holes_m
+  superimposed:
+    - name: board
+    - operation: stack
+      name: pcb_l
+    - operation: stack
+      name: pcb_r
+    - operation: stack
+      name: pcb_m
+    - operation: stack
+      name: pcb_b
+    - operation: stack
+      name: keys
+    - operation: stack
+      name: mounting
+pcbs:
+  pcb_l:
+    outlines:
+      main:
+        outline: pcb_l
+      holes:
+        outline: holes_l
+    footprints:
+      mx_switch:
+        what: mx
+        where: /^(matrix|thumbfan)_/
+        params:
+          keycaps: true
+          reverse: false
+          hotswap: false
+          from: "{{column_net}}"
+          to: "{{colrow}}"
+      diode:
+        what: diode_smd
+        where: /^(matrix|thumbfan)_/
+        params:
+          from: "{{colrow}}"
+          to: "{{row_net}}"
+        adjust:
+          shift: [0, -8.5] # in front of the LED, and just clear of the switch housing
+      led:
+        what: led
+        where: /^(matrix|thumbfan)_/
+        params:
+          cathode: LED
+          anode: "light_{{colrow}}"
+        adjust:
+          shift: [0, -5.08] # below the window in the switch
+      resistor:
+        what: resistor
+        where: /^(matrix|thumbfan)_/
+        params:
+          from: "light_{{colrow}}"
+          to: 5V
+        adjust:
+          shift: [4.5, -3.2] # near the anode of the LED, and 2 mm clear of the standoffs
+      conn_pad:
+        what: wire
+        where: /^conn_/
+        params:
+          net: "{{row_net}}"
+          label: true
+      title:
+        what: title
+        where:
+          ref: matrix_inner_bottom
+          shift: [17, 0] # between the inner keys and the board edge
+  pcb_r:
+    outlines:
+      main:
+        outline: pcb_r
+      holes:
+        outline: holes_r
+    footprints:
+      mx_switch:
+        what: mx
+        where: /^mirror_(matrix|thumbfan)_/
+        params:
+          keycaps: true
+          reverse: false
+          hotswap: false
+          from: "{{column_net}}"
+          to: "{{colrow}}"
+      diode:
+        what: diode_smd
+        where: /^mirror_(matrix|thumbfan)_/
+        params:
+          from: "{{colrow}}"
+          to: "{{row_net}}"
+        adjust:
+          shift: [0, -8.5] # in front of the LED, and just clear of the switch housing
+      led:
+        what: led
+        where: /^mirror_(matrix|thumbfan)_/
+        params:
+          cathode: LED
+          anode: "light_{{colrow}}"
+        adjust:
+          shift: [0, -5.08] # below the window in the switch
+      resistor:
+        what: resistor
+        where: /^mirror_(matrix|thumbfan)_/
+        params:
+          from: "light_{{colrow}}"
+          to: 5V
+        adjust:
+          shift: [-4.5, -3.2] # near the anode of the LED, and 2 mm clear of the standoffs
+      conn_pad:
+        what: wire
+        where: /^mirror_conn_/
+        params:
+          net: "{{row_net}}"
+          label: true
+      title:
+        what: title
+        where:
+          ref: mirror_matrix_inner_bottom
+          shift: [17, 0]
+  pcb_m:
+    outlines:
+      main:
+        outline: pcb_m
+      holes:
+        outline: holes_m
+    footprints:
+      reset:
+        what: button_smd
+        params:
+          from: GND
+          to: RST
+        where:
+          ref: mid
+          shift: [0, -66]
+      conn_pad:
+        what: wire
+        where: /^(mirror_)?connm_/
+        params:
+          net: "{{row_net}}"
+      pico:
+        what: pico
+        where:
+          ref: mid
+          shift: [0, -25.5] # 51mm long, USB end flush with the top edge
+        params:
+          P40: 5V # from USB
+      transistor: # switches the light
+        what: transistor
+        where:
+          ref: mid
+          shift: [15, -17.5] # beside GPIO28 and a GND pin
+        params:
+          gate: GPIO28
+          source: GND
+          drain: LED
+      title:
+        what: title
+        where:
+          ref: mid
+          shift: [0, -54] # between the pico and the lower screw holes

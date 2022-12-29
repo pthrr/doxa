@@ -1,0 +1,48 @@
+diff --git a/dist/esm/peripherals/usb.js b/dist/esm/peripherals/usb.js
+index f2502f0016a356b3c87cce36ad6e67fe704e0d7f..7ba5f83ae46891ffeeaf13eadfdb657750f46c5b 100644
+--- a/dist/esm/peripherals/usb.js
++++ b/dist/esm/peripherals/usb.js
+@@ -166,7 +166,9 @@ const SIE_WRITECLEAR_MASK = SIE_DATA_SEQ_ERROR |
+     SIE_BUS_RESET |
+     SIE_TRANS_COMPLETE |
+     SIE_SETUP_REC |
+-    SIE_RESUME;
++    SIE_RESUME |
++    // doxa: the firmware clears this bit too, or it would see the bus fall asleep again and again
++    SIE_SUSPENDED;
+ class USBEndpointAlarm {
+     constructor(alarm) {
+         this.alarm = alarm;
+@@ -449,7 +451,10 @@ export class RPUSBController extends BasePeripheral {
+             const bufferLength = value & USB_BUF_CTRL_LEN_MASK;
+             const bufferOffset = this.getEndpointBufferOffset(endpoint, bufferOut);
+             this.debug(`Start USB transfer, endPoint=${endpoint}, direction=${bufferOut ? 'out' : 'in'} buffer=${bufferOffset.toString(16)} length=${bufferLength}`);
+-            value &= ~USB_BUF_CTRL_AVAILABLE;
++            // doxa: an OUT buffer stays available until the host has filled it
++            if (!bufferOut) {
++                value &= ~USB_BUF_CTRL_AVAILABLE;
++            }
+             this.rp2040.usbDPRAMView.setUint32(offset, value, true);
+             if (bufferOut) {
+                 (_b = this.onEndpointRead) === null || _b === void 0 ? void 0 : _b.call(this, endpoint, bufferLength);
+@@ -475,6 +480,7 @@ export class RPUSBController extends BasePeripheral {
+         const requestedLength = bufControl & USB_BUF_CTRL_LEN_MASK;
+         const newLength = Math.min(buffer.length, requestedLength);
+         bufControl |= USB_BUF_CTRL_FULL;
++        bufControl &= ~USB_BUF_CTRL_AVAILABLE;
+         bufControl = (bufControl & ~USB_BUF_CTRL_LEN_MASK) | (newLength & USB_BUF_CTRL_LEN_MASK);
+         this.rp2040.usbDPRAMView.setUint32(bufControlReg, bufControl, true);
+         this.rp2040.usbDPRAM.set(buffer.subarray(0, newLength), bufferOffset);
+diff --git a/dist/esm/peripherals/watchdog.js b/dist/esm/peripherals/watchdog.js
+index d857953ca77a3f42efbea9a3faf94f9d9cbef343..a373e45551032a3d9c1c7425d4602b7026aaeba2 100644
+--- a/dist/esm/peripherals/watchdog.js
++++ b/dist/esm/peripherals/watchdog.js
+@@ -55,6 +55,8 @@ export class RPWatchdog extends BasePeripheral {
+         this.alarm = new Timer32PeriodicAlarm(this.timer, () => {
+             var _a;
+             this.reason = TIMER;
++            // doxa: the reset stops the watchdog; it would fire again at once, forever
++            this.alarm.enable = false;
+             (_a = this.onWatchdogTrigger) === null || _a === void 0 ? void 0 : _a.call(this);
+         });
+         this.alarm.target = 0;

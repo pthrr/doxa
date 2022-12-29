@@ -1,0 +1,149 @@
+version: "3"
+
+vars:
+  # Linux names the port after the three texts in src/usb.rs. The keyboard is interface 00, the serial port 01.
+  PORT: /dev/serial/by-id/usb-doxa_doxa_keyboard_000001-if01
+
+tasks:
+  default:
+    desc: List all tasks
+    silent: true
+    cmds:
+      - task --list-all
+
+  install:
+    desc: Install the pinned packages of the emulator tests when they changed
+    dir: tests/system
+    sources:
+      - package.json
+      - patches/*
+      - pnpm-lock.yaml
+      - pnpm-workspace.yaml
+    generates:
+      - node_modules/.modules.yaml
+    cmds:
+      - pnpm install --frozen-lockfile
+
+  build:
+    desc: Build the firmware for the Pico
+    cmds:
+      - cargo build --release
+
+  flash:
+    desc: Write the firmware to the Pico over USB
+    cmds:
+      # First, so that the keyboard keeps running if the build fails
+      - task: build
+      - task: bootloader
+      - cargo run --release
+
+  bootloader:
+    desc: Restart the keyboard into its bootloader, if it is not there already
+    silent: true
+    cmds:
+      - |
+        if [ -e {{.PORT}} ]; then
+          stty -F {{.PORT}} raw -echo
+          # The first line end finishes what may have been typed before
+          printf '\nbootloader\n' > {{.PORT}}
+        fi
+
+        for attempt in $(seq 25); do
+          if picotool info > /dev/null 2>&1; then
+            exit 0
+          fi
+
+          sleep 0.2
+        done
+
+        picotool info || true
+        echo "No bootloader found. Hold BOOTSEL on the Pico while you plug it in, then try again." >&2
+        exit 1
+
+  log:
+    desc: Show the log of the keyboard, also after it restarts, and send it commands such as help
+    cmds:
+      - tio --input-mode line {{.PORT}}
+
+  lint:
+    desc: Check lints and types; task ergogen:lint in the root checks the types of scripts/
+    deps:
+      - install
+    cmds:
+      - cargo clippy -- -D warnings
+      - cargo clippy --lib --tests --no-default-features --target host-tuple -- -D warnings
+      - biome lint --error-on-warnings .
+      - pnpm --dir tests/system exec tsc
+
+  format:
+    desc: Format the Rust, Markdown, YAML and script files
+    cmds:
+      - cargo fmt
+      - biome format --write .
+      - prettier --write '**/*.md'
+
+  format:check:
+    desc: Check the formatting format writes
+    cmds:
+      - cargo fmt --check
+      - biome format .
+      - prettier --check '**/*.md'
+
+  render:
+    desc: Draw render/layout.svg, which shows what each key types
+    sources:
+      - src/keymap.rs
+      - scripts/render.mts
+      - ../ergogen_v4/board/points/points.yaml
+    generates:
+      - render/layout.svg
+    cmds:
+      - mkdir -p render
+      - node scripts/render.mts
+
+  test:integration:
+    desc: Run the tests of the library
+    cmds:
+      - cargo test --test integration --no-default-features --target host-tuple
+
+  test:system:
+    desc: Run the firmware in an emulated Pico, if it or the tests changed
+    deps:
+      - build
+      - install
+    dir: tests/system
+    sources:
+      - "*.ts"
+      - ../../target/thumbv6m-none-eabi/release/doxa-firmware
+      - patches/*
+      - pnpm-lock.yaml
+    cmds:
+      # Without the limit, a run in which the emulator loops would never end
+      - timeout 30 pnpm exec tsx --test
+
+  pre:
+    desc: Lint, build, test and check the formatting (pre-commit)
+    cmds:
+      - task: lint
+      - task: build
+      - task: test:integration
+      - task: test:system
+      - task: format:check
+
+  test:
+    desc: Rerun pre on every change
+    cmds:
+      - >-
+        watchexec --restart --watch src --watch scripts --watch tests --watch linker --watch build.rs
+        --watch Cargo.toml
+        -- task pre
+
+  update:
+    desc: Bump the flake inputs, every crate and every package to its newest version, majors included
+    cmds:
+      - nix flake update --flake ..
+      - cargo upgrade --incompatible
+      - cargo update
+      # @types/node stays on the major version of the Node in the flake
+      - pnpm --dir tests/system update --latest '!@types/node'
+      - pnpm --dir tests/system update @types/node

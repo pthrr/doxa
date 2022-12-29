@@ -1,0 +1,217 @@
+models:
+    export:
+        models:
+            a:
+                models:
+                    a:
+                        models:
+                            a:
+                                models:
+                                    a:
+                                        models: {}
+                                        origin:
+                                            - 0
+                                            - 0
+                                    b:
+                                        models:
+                                            a:
+                                                models: {}
+                                                origin:
+                                                    - 0
+                                                    - 0
+                                            b:
+                                                paths:
+                                                    p10_1:
+                                                        type: line
+                                                        origin:
+                                                            - 242.9820922788721
+                                                            - -135.69126822598972
+                                                        end:
+                                                            - 241.79324768304699
+                                                            - -136.58644288423582
+                                                    p11:
+                                                        type: line
+                                                        origin:
+                                                            - 240.5902040949171
+                                                            - -136.9887301
+                                                        end:
+                                                            - 219.17240430508284
+                                                            - -136.9887301
+                                                    p12:
+                                                        type: line
+                                                        origin:
+                                                            - 217.96936071695296
+                                                            - -136.5864428842358
+                                                        end:
+                                                            - 216.7805161211279
+                                                            - -135.69126822598975
+                                                origin:
+                                                    - 0
+                                                    - 0
+                                            fillet_0_0:
+                                                paths:
+                                                    fillet9:
+                                                        origin:
+                                                            - 240.5902040949171
+                                                            - -134.9887301
+                                                        radius: 2
+                                                        startAngle: 270
+                                                        endAngle: 306.97896595630374
+                                                        type: arc
+                                                    fillet10:
+                                                        origin:
+                                                            - 219.17240430508284
+                                                            - -134.9887301
+                                                        radius: 2
+                                                        startAngle: 233.0210340436958
+                                                        endAngle: 270
+                                                        type: arc
+                                                origin:
+                                                    - 0
+                                                    - 0
+                                        origin:
+                                            - 0
+                                            - 0
+                                origin:
+                                    - 0
+                                    - 0
+                            b:
+                                models:
+                                    a:
+                                        models: {}
+                                        origin:
+                                            - 0
+                                            - 0
+                                    b:
+                                        paths:
+                                            ShapeLine3:
+                                                type: line
+                                                origin:
+                                                    - 236.62491859604532
+                                                    - -97.90179519999998
+                                                end:
+                                                    - 223.13768980395466
+                                                    - -97.90179519999998
+                                        origin:
+                                            - 0
+                                            - 0
+                                origin:
+                                    - 0
+                                    - 0
+                        origin:
+                            - 0
+                            - 0
+                    b:
+                        models:
+                            a:
+                                models: {}
+                                origin:
+                                    - 0
+                                    - 0
+                            b:
+                                paths:
+                                    p5:
+                                        type: line
+                                        origin:
+                                            - 223.13768980395466
+                                            - -97.90179520000004
+                                        end:
+                                            - 228.95237522224002
+                                            - -119.47035678826364
+                                    p6:
+                                        type: line
+                                        origin:
+                                            - 228.7052052378327
+                                            - -121.07008353207902
+                                        end:
+                                            - 219.66744659294255
+                                            - -135.17268696721231
+                                origin:
+                                    - 0
+                                    - 0
+                            fillet_0_0:
+                                paths:
+                                    fillet4:
+                                        origin:
+                                            - 227.02131835414795
+                                            - -119.99095200662055
+                                        radius: 2
+                                        startAngle: 327.34591615226987
+                                        endAngle: 15.08772192996101
+                                        type: arc
+                                    fillet5:
+                                        origin:
+                                            - 217.98355970925778
+                                            - -134.0935554417539
+                                        radius: 2
+                                        startAngle: 233.02103404369677
+                                        endAngle: 327.3459161522717
+                                        type: arc
+                                origin:
+                                    - 0
+                                    - 0
+                        origin:
+                            - 0
+                            - 0
+                origin:
+                    - 0
+                    - 0
+            b:
+                models:
+                    a:
+                        models: {}
+                        origin:
+                            - 0
+                            - 0
+                    b:
+                        paths:
+                            p5:
+                                type: line
+                                origin:
+                                    - 236.62491859604532
+                                    - -97.90179520000004
+                                end:
+                                    - 230.81023317776004
+                                    - -119.47035678826342
+                            p6:
+                                type: line
+                                origin:
+                                    - 231.05740316216722
+                                    - -121.07008353207894
+                                end:
+                                    - 240.09516180705745
+                                    - -135.1726869672124
+                        origin:
+                            - 0
+                            - 0
+                    fillet_0_0:
+                        paths:
+                            fillet4:
+                                origin:
+                                    - 232.74129004585205
+                                    - -119.99095200662043
+                                radius: 2
+                                startAngle: 164.9122780700354
+                                endAngle: 212.6540838477295
+                                type: arc
+                            fillet5:
+                                origin:
+                                    - 241.77904869074223
+                                    - -134.09355544175395
+                                radius: 2
+                                startAngle: 212.654083847729
+                                endAngle: 306.9789659563047
+                                type: arc
+                        origin:
+                            - 0
+                            - 0
+                origin:
+                    - 0
+                    - 0
+        origin:
+            - 0
+            - 0
+units: mm
+origin:
+    - 0
+    - 0

@@ -1,0 +1,45 @@
+[package]
+name = "doxa-firmware"
+version = "0.1.0"
+edition = "2024"
+
+# The program runs on the Pico only. The tests switch this feature off, because they run on the computer that builds
+# the firmware, and Cargo would build the program for that computer too.
+[features]
+default = ["pico"]
+pico = []
+
+[[bin]]
+name = "doxa-firmware"
+path = "src/main.rs"
+required-features = ["pico"]
+test = false
+bench = false
+
+[dependencies]
+usbd-hid = "0.10"
+
+[target.'cfg(target_os = "none")'.dependencies]
+cortex-m = { version = "0.7", features = ["inline-asm"] }
+cortex-m-rt = "0.7"
+embassy-executor = { version = "0.10", features = ["platform-cortex-m", "executor-thread", "log"] }
+embassy-futures = "0.1"
+embassy-rp = { version = "0.10", features = ["rp2040", "time-driver", "critical-section-impl", "log"] }
+embassy-sync = { version = "0.9", features = ["log"] }
+embassy-time = { version = "0.5", features = ["log"] }
+# Pinned: embassy-rp 0.10 implements the USB driver of 0.6, not the one of 0.7. Raise both together, and
+# embassy-usb-logger with them.
+embassy-usb = { version = "=0.6.0", features = ["log"] }
+embassy-usb-logger = "=0.6.0"
+log = "0.4"
+panic-persist = { version = "0.3", features = ["utf8"] }
+portable-atomic = { version = "1", features = ["critical-section"] }
+static_cell = "2"
+
+[dev-dependencies]
+proptest = { version = "1", default-features = false, features = ["std"] }
+
+[profile.release]
+debug = 2
+lto = true
+opt-level = "s"

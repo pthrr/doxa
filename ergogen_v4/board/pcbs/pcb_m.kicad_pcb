@@ -1,0 +1,631 @@
+
+
+(kicad_pcb (version 20171130) (host pcbnew 5.1.6)
+
+  (page A3)
+  (title_block
+    (title "pcb_m")
+    (rev "v1.0.0")
+    (company "Unknown")
+  )
+
+  (general
+    (thickness 1.6)
+  )
+
+  (layers
+    (0 F.Cu signal)
+    (31 B.Cu signal)
+    (32 B.Adhes user)
+    (33 F.Adhes user)
+    (34 B.Paste user)
+    (35 F.Paste user)
+    (36 B.SilkS user)
+    (37 F.SilkS user)
+    (38 B.Mask user)
+    (39 F.Mask user)
+    (40 Dwgs.User user)
+    (41 Cmts.User user)
+    (42 Eco1.User user)
+    (43 Eco2.User user)
+    (44 Edge.Cuts user)
+    (45 Margin user)
+    (46 B.CrtYd user)
+    (47 F.CrtYd user)
+    (48 B.Fab user)
+    (49 F.Fab user)
+  )
+
+  (setup
+    (last_trace_width 0.25)
+    (trace_clearance 0.2)
+    (zone_clearance 0.508)
+    (zone_45_only no)
+    (trace_min 0.2)
+    (via_size 0.8)
+    (via_drill 0.4)
+    (via_min_size 0.4)
+    (via_min_drill 0.3)
+    (uvia_size 0.3)
+    (uvia_drill 0.1)
+    (uvias_allowed no)
+    (uvia_min_size 0.2)
+    (uvia_min_drill 0.1)
+    (edge_width 0.05)
+    (segment_width 0.2)
+    (pcb_text_width 0.3)
+    (pcb_text_size 1.5 1.5)
+    (mod_edge_width 0.12)
+    (mod_text_size 1 1)
+    (mod_text_width 0.15)
+    (pad_size 1.524 1.524)
+    (pad_drill 0.762)
+    (pad_to_mask_clearance 0.05)
+    (aux_axis_origin 0 0)
+    (visible_elements FFFFFF7F)
+    (pcbplotparams
+      (layerselection 0x010fc_ffffffff)
+      (usegerberextensions false)
+      (usegerberattributes true)
+      (usegerberadvancedattributes true)
+      (creategerberjobfile true)
+      (excludeedgelayer true)
+      (linewidth 0.100000)
+      (plotframeref false)
+      (viasonmask false)
+      (mode 1)
+      (useauxorigin false)
+      (hpglpennumber 1)
+      (hpglpenspeed 20)
+      (hpglpendiameter 15.000000)
+      (psnegative false)
+      (psa4output false)
+      (plotreference true)
+      (plotvalue true)
+      (plotinvisibletext false)
+      (padsonsilk false)
+      (subtractmaskfromsilk false)
+      (outputformat 1)
+      (mirror false)
+      (drillshape 1)
+      (scaleselection 1)
+      (outputdirectory ""))
+  )
+
+  (net 0 "")
+(net 1 "GND")
+(net 2 "RST")
+(net 3 "GPIO0")
+(net 4 "GPIO1")
+(net 5 "GPIO2")
+(net 6 "GPIO3")
+(net 7 "GPIO4")
+(net 8 "GPIO5")
+(net 9 "GPIO6")
+(net 10 "GPIO14")
+(net 11 "GPIO15")
+(net 12 "GPIO16")
+(net 13 "GPIO17")
+(net 14 "GPIO18")
+(net 15 "GPIO19")
+(net 16 "5V")
+(net 17 "LED")
+(net 18 "GPIO7")
+(net 19 "GPIO8")
+(net 20 "GPIO9")
+(net 21 "GPIO10")
+(net 22 "GPIO11")
+(net 23 "GPIO12")
+(net 24 "GPIO13")
+(net 25 "GPIO20")
+(net 26 "GPIO21")
+(net 27 "GPIO22")
+(net 28 "GPIO26")
+(net 29 "GPIO27")
+(net 30 "GPIO28")
+(net 31 "ADC_VREF")
+(net 32 "VCC")
+(net 33 "3V3_EN")
+(net 34 "VSYS")
+
+  (net_class Default "This is the default net class."
+    (clearance 0.2)
+    (trace_width 0.25)
+    (via_dia 0.8)
+    (via_drill 0.4)
+    (uvia_dia 0.3)
+    (uvia_drill 0.1)
+    (add_net "")
+(add_net "GND")
+(add_net "RST")
+(add_net "GPIO0")
+(add_net "GPIO1")
+(add_net "GPIO2")
+(add_net "GPIO3")
+(add_net "GPIO4")
+(add_net "GPIO5")
+(add_net "GPIO6")
+(add_net "GPIO14")
+(add_net "GPIO15")
+(add_net "GPIO16")
+(add_net "GPIO17")
+(add_net "GPIO18")
+(add_net "GPIO19")
+(add_net "5V")
+(add_net "LED")
+(add_net "GPIO7")
+(add_net "GPIO8")
+(add_net "GPIO9")
+(add_net "GPIO10")
+(add_net "GPIO11")
+(add_net "GPIO12")
+(add_net "GPIO13")
+(add_net "GPIO20")
+(add_net "GPIO21")
+(add_net "GPIO22")
+(add_net "GPIO26")
+(add_net "GPIO27")
+(add_net "GPIO28")
+(add_net "ADC_VREF")
+(add_net "VCC")
+(add_net "3V3_EN")
+(add_net "VSYS")
+  )
+
+  
+    (module SW_TS-1187A (layer F.Cu) (tedit 0)
+        (at 229.8813042 90.90179519999998 0)
+        (attr smd)
+        (fp_text reference "B1" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "TS-1187A-B-A-B C318884" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (fp_line (start 2.75 1.25) (end 1.25 2.75) (layer F.SilkS) (width 0.15))
+        (fp_line (start 2.75 -1.25) (end 1.25 -2.75) (layer F.SilkS) (width 0.15))
+        (fp_line (start 2.75 -1.25) (end 2.75 1.25) (layer F.SilkS) (width 0.15))
+        (fp_line (start -1.25 2.75) (end 1.25 2.75) (layer F.SilkS) (width 0.15))
+        (fp_line (start -1.25 -2.75) (end 1.25 -2.75) (layer F.SilkS) (width 0.15))
+        (fp_line (start -2.75 1.25) (end -1.25 2.75) (layer F.SilkS) (width 0.15))
+        (fp_line (start -2.75 -1.25) (end -1.25 -2.75) (layer F.SilkS) (width 0.15))
+        (fp_line (start -2.75 -1.25) (end -2.75 1.25) (layer F.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -3.1 -1.85 0) (size 1.8 1.1) (layers F.Cu F.Paste F.Mask) (net 1 "GND"))
+        (pad 1 smd rect (at 3.1 -1.85 0) (size 1.8 1.1) (layers F.Cu F.Paste F.Mask) (net 1 "GND"))
+        (pad 2 smd rect (at -3.1 1.85 0) (size 1.8 1.1) (layers F.Cu F.Paste F.Mask) (net 2 "RST"))
+        (pad 2 smd rect (at 3.1 1.85 0) (size 1.8 1.1) (layers F.Cu F.Paste F.Mask) (net 2 "RST"))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 216.860973 65.018209 16.565051134003273)
+        (fp_text reference "W1" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 3 "GPIO0"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 216.1425115 62.6027974 16.565051134003273)
+        (fp_text reference "W2" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 4 "GPIO1"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 215.42405000000002 60.1873858 16.565051134003273)
+        (fp_text reference "W3" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 5 "GPIO2"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 214.70558850000003 57.7719742 16.565051134003273)
+        (fp_text reference "W4" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 6 "GPIO3"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 213.98712700000004 55.356562600000004 16.565051134003273)
+        (fp_text reference "W5" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 7 "GPIO4"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 213.26866550000005 52.941151000000005 16.565051134003273)
+        (fp_text reference "W6" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 8 "GPIO5"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 212.55020400000006 50.525739400000006 16.565051134003273)
+        (fp_text reference "W7" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 9 "GPIO6"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 211.83174250000008 48.11032780000001 16.565051134003273)
+        (fp_text reference "W8" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 10 "GPIO14"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 211.1132810000001 45.69491620000001 16.565051134003273)
+        (fp_text reference "W9" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 11 "GPIO15"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 210.3948195000001 43.27950460000001 16.565051134003273)
+        (fp_text reference "W10" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 12 "GPIO16"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 209.6763580000001 40.86409300000001 16.565051134003273)
+        (fp_text reference "W11" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 13 "GPIO17"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 208.95789650000012 38.44868140000001 16.565051134003273)
+        (fp_text reference "W12" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 14 "GPIO18"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 208.23943500000013 36.033269800000014 16.565051134003273)
+        (fp_text reference "W13" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 15 "GPIO19"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 207.52097350000014 33.617858200000015 16.565051134003273)
+        (fp_text reference "W14" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 16 "5V"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 206.80251200000015 31.202446600000016 16.565051134003273)
+        (fp_text reference "W15" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 17 "LED"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 242.90163539999998 65.018209 -16.565051134003273)
+        (fp_text reference "W16" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 18 "GPIO7"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 243.62009689999996 62.6027974 -16.565051134003273)
+        (fp_text reference "W17" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 19 "GPIO8"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 244.33855839999995 60.1873858 -16.565051134003273)
+        (fp_text reference "W18" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 20 "GPIO9"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 245.05701989999994 57.7719742 -16.565051134003273)
+        (fp_text reference "W19" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 21 "GPIO10"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 245.77548139999993 55.356562600000004 -16.565051134003273)
+        (fp_text reference "W20" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 22 "GPIO11"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 246.49394289999992 52.941151000000005 -16.565051134003273)
+        (fp_text reference "W21" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 23 "GPIO12"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 247.2124043999999 50.525739400000006 -16.565051134003273)
+        (fp_text reference "W22" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 24 "GPIO13"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 247.9308658999999 48.11032780000001 -16.565051134003273)
+        (fp_text reference "W23" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 10 "GPIO14"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 248.6493273999999 45.69491620000001 -16.565051134003273)
+        (fp_text reference "W24" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 11 "GPIO15"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 249.36778889999988 43.27950460000001 -16.565051134003273)
+        (fp_text reference "W25" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 12 "GPIO16"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 250.08625039999987 40.86409300000001 -16.565051134003273)
+        (fp_text reference "W26" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 13 "GPIO17"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 250.80471189999986 38.44868140000001 -16.565051134003273)
+        (fp_text reference "W27" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 14 "GPIO18"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 251.52317339999985 36.033269800000014 -16.565051134003273)
+        (fp_text reference "W28" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 15 "GPIO19"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 252.24163489999984 33.617858200000015 -16.565051134003273)
+        (fp_text reference "W29" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 16 "5V"))
+        
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 252.96009639999983 31.202446600000016 -16.565051134003273)
+        (fp_text reference "W30" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 17 "LED"))
+        
+    )
+    
+
+    (module Pico (layer F.Cu) (tedit 0)
+        (at 229.8813042 50.40179519999999 0)
+        (fp_text reference "U1" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "Pico" (at 0 2.54) (layer F.Fab) (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (fp_line (start -10.5 -25.5) (end 10.5 -25.5) (layer F.Fab) (width 0.12))
+        (fp_line (start 10.5 -25.5) (end 10.5 25.5) (layer F.Fab) (width 0.12))
+        (fp_line (start 10.5 25.5) (end -10.5 25.5) (layer F.Fab) (width 0.12))
+        (fp_line (start -10.5 25.5) (end -10.5 -25.5) (layer F.Fab) (width 0.12))
+
+        (pad "" np_thru_hole circle (at -2.725 -24) (size 1.8 1.8) (drill 1.8) (layers *.Cu *.Mask))
+        (pad "" np_thru_hole circle (at 2.725 -24) (size 1.8 1.8) (drill 1.8) (layers *.Cu *.Mask))
+        (pad "" np_thru_hole circle (at -2.425 -20.97) (size 1.5 1.5) (drill 1.5) (layers *.Cu *.Mask))
+        (pad "" np_thru_hole circle (at 2.425 -20.97) (size 1.5 1.5) (drill 1.5) (layers *.Cu *.Mask))
+        
+        (pad 1 thru_hole oval (at -8.89 -24.13 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 3 "GPIO0"))
+        (pad 1 smd rect (at -8.89 -24.13 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 3 "GPIO0"))
+        (pad 2 thru_hole oval (at -8.89 -21.59 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 4 "GPIO1"))
+        (pad 2 smd rect (at -8.89 -21.59 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 4 "GPIO1"))
+        (pad 3 thru_hole oval (at -8.89 -19.05 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 1 "GND"))
+        (pad 3 smd rect (at -8.89 -19.05 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 1 "GND"))
+        (pad 4 thru_hole oval (at -8.89 -16.51 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 5 "GPIO2"))
+        (pad 4 smd rect (at -8.89 -16.51 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 5 "GPIO2"))
+        (pad 5 thru_hole oval (at -8.89 -13.97 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 6 "GPIO3"))
+        (pad 5 smd rect (at -8.89 -13.97 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 6 "GPIO3"))
+        (pad 6 thru_hole oval (at -8.89 -11.43 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 7 "GPIO4"))
+        (pad 6 smd rect (at -8.89 -11.43 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 7 "GPIO4"))
+        (pad 7 thru_hole oval (at -8.89 -8.89 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 8 "GPIO5"))
+        (pad 7 smd rect (at -8.89 -8.89 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 8 "GPIO5"))
+        (pad 8 thru_hole oval (at -8.89 -6.35 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 1 "GND"))
+        (pad 8 smd rect (at -8.89 -6.35 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 1 "GND"))
+        (pad 9 thru_hole oval (at -8.89 -3.81 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 9 "GPIO6"))
+        (pad 9 smd rect (at -8.89 -3.81 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 9 "GPIO6"))
+        (pad 10 thru_hole oval (at -8.89 -1.27 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 18 "GPIO7"))
+        (pad 10 smd rect (at -8.89 -1.27 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 18 "GPIO7"))
+        (pad 11 thru_hole oval (at -8.89 1.27 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 19 "GPIO8"))
+        (pad 11 smd rect (at -8.89 1.27 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 19 "GPIO8"))
+        (pad 12 thru_hole oval (at -8.89 3.81 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 20 "GPIO9"))
+        (pad 12 smd rect (at -8.89 3.81 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 20 "GPIO9"))
+        (pad 13 thru_hole oval (at -8.89 6.35 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 1 "GND"))
+        (pad 13 smd rect (at -8.89 6.35 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 1 "GND"))
+        (pad 14 thru_hole oval (at -8.89 8.89 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 21 "GPIO10"))
+        (pad 14 smd rect (at -8.89 8.89 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 21 "GPIO10"))
+        (pad 15 thru_hole oval (at -8.89 11.43 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 22 "GPIO11"))
+        (pad 15 smd rect (at -8.89 11.43 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 22 "GPIO11"))
+        (pad 16 thru_hole oval (at -8.89 13.97 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 23 "GPIO12"))
+        (pad 16 smd rect (at -8.89 13.97 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 23 "GPIO12"))
+        (pad 17 thru_hole oval (at -8.89 16.51 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 24 "GPIO13"))
+        (pad 17 smd rect (at -8.89 16.51 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 24 "GPIO13"))
+        (pad 18 thru_hole oval (at -8.89 19.05 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 1 "GND"))
+        (pad 18 smd rect (at -8.89 19.05 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 1 "GND"))
+        (pad 19 thru_hole oval (at -8.89 21.59 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 10 "GPIO14"))
+        (pad 19 smd rect (at -8.89 21.59 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 10 "GPIO14"))
+        (pad 20 thru_hole oval (at -8.89 24.13 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 11 "GPIO15"))
+        (pad 20 smd rect (at -8.89 24.13 0) (size 3.5 1.7) (drill (offset -0.9 0)) (layers F.Cu F.Mask) (net 11 "GPIO15"))
+        (pad 21 thru_hole oval (at 8.89 24.13 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 12 "GPIO16"))
+        (pad 21 smd rect (at 8.89 24.13 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 12 "GPIO16"))
+        (pad 22 thru_hole oval (at 8.89 21.59 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 13 "GPIO17"))
+        (pad 22 smd rect (at 8.89 21.59 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 13 "GPIO17"))
+        (pad 23 thru_hole oval (at 8.89 19.05 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 1 "GND"))
+        (pad 23 smd rect (at 8.89 19.05 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 1 "GND"))
+        (pad 24 thru_hole oval (at 8.89 16.51 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 14 "GPIO18"))
+        (pad 24 smd rect (at 8.89 16.51 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 14 "GPIO18"))
+        (pad 25 thru_hole oval (at 8.89 13.97 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 15 "GPIO19"))
+        (pad 25 smd rect (at 8.89 13.97 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 15 "GPIO19"))
+        (pad 26 thru_hole oval (at 8.89 11.43 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 25 "GPIO20"))
+        (pad 26 smd rect (at 8.89 11.43 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 25 "GPIO20"))
+        (pad 27 thru_hole oval (at 8.89 8.89 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 26 "GPIO21"))
+        (pad 27 smd rect (at 8.89 8.89 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 26 "GPIO21"))
+        (pad 28 thru_hole oval (at 8.89 6.35 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 1 "GND"))
+        (pad 28 smd rect (at 8.89 6.35 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 1 "GND"))
+        (pad 29 thru_hole oval (at 8.89 3.81 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 27 "GPIO22"))
+        (pad 29 smd rect (at 8.89 3.81 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 27 "GPIO22"))
+        (pad 30 thru_hole oval (at 8.89 1.27 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 2 "RST"))
+        (pad 30 smd rect (at 8.89 1.27 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 2 "RST"))
+        (pad 31 thru_hole oval (at 8.89 -1.27 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 28 "GPIO26"))
+        (pad 31 smd rect (at 8.89 -1.27 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 28 "GPIO26"))
+        (pad 32 thru_hole oval (at 8.89 -3.81 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 29 "GPIO27"))
+        (pad 32 smd rect (at 8.89 -3.81 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 29 "GPIO27"))
+        (pad 33 thru_hole oval (at 8.89 -6.35 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 1 "GND"))
+        (pad 33 smd rect (at 8.89 -6.35 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 1 "GND"))
+        (pad 34 thru_hole oval (at 8.89 -8.89 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 30 "GPIO28"))
+        (pad 34 smd rect (at 8.89 -8.89 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 30 "GPIO28"))
+        (pad 35 thru_hole oval (at 8.89 -11.43 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 31 "ADC_VREF"))
+        (pad 35 smd rect (at 8.89 -11.43 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 31 "ADC_VREF"))
+        (pad 36 thru_hole oval (at 8.89 -13.97 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 32 "VCC"))
+        (pad 36 smd rect (at 8.89 -13.97 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 32 "VCC"))
+        (pad 37 thru_hole oval (at 8.89 -16.51 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 33 "3V3_EN"))
+        (pad 37 smd rect (at 8.89 -16.51 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 33 "3V3_EN"))
+        (pad 38 thru_hole oval (at 8.89 -19.05 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 1 "GND"))
+        (pad 38 smd rect (at 8.89 -19.05 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 1 "GND"))
+        (pad 39 thru_hole oval (at 8.89 -21.59 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 34 "VSYS"))
+        (pad 39 smd rect (at 8.89 -21.59 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 34 "VSYS"))
+        (pad 40 thru_hole oval (at 8.89 -24.13 0) (size 1.7 1.7) (drill 1.02) (layers *.Cu *.Mask) (net 16 "5V"))
+        (pad 40 smd rect (at 8.89 -24.13 0) (size 3.5 1.7) (drill (offset 0.9 0)) (layers F.Cu F.Mask) (net 16 "5V"))
+    )
+    
+
+    (module SOT-23 (layer F.Cu) (tedit 0)
+        (at 244.8813042 42.40179519999999 0)
+        (attr smd)
+        (fp_text reference "Q1" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "AO3400A C20917" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (fp_line (start -0.65 -1.56) (end 0.65 -1.56) (layer F.SilkS) (width 0.15))
+        (fp_line (start -0.65 1.56) (end 0.65 1.56) (layer F.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at 0.9375 0.95 0) (size 1.475 0.6) (layers F.Cu F.Paste F.Mask) (net 30 "GPIO28"))
+        (pad 2 smd rect (at 0.9375 -0.95 0) (size 1.475 0.6) (layers F.Cu F.Paste F.Mask) (net 1 "GND"))
+        (pad 3 smd rect (at -0.9375 0 0) (size 1.475 0.6) (layers F.Cu F.Paste F.Mask) (net 17 "LED"))
+    )
+    
+
+    (gr_text "doxa ${TITLE} ${REVISION}" (at 229.8813042 78.90179519999998 0) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+    
+  (gr_line (start 202.56114860318016 24.901795199999988) (end 257.20145979681973 24.901795199999988) (angle 90) (layer Edge.Cuts) (width 0.15))
+(gr_arc (start 202.56114860318016 22.901795199999988) (end 202.45092580318016 24.898755599999987) (angle -3.1592512870370797) (layer Edge.Cuts) (width 0.15))
+(gr_arc (start 257.20145979681973 22.901795199999988) (end 257.20145979681973 24.901795199999988) (angle -3.1592512870363407) (layer Edge.Cuts) (width 0.15))
+(gr_arc (start 200.73031778406903 26.57192876815561) (end 203.03070978406902 25.88767966815561) (angle -27.634176216831094) (layer Edge.Cuts) (width 0.15))
+(gr_line (start 203.03070976487032 25.887679703611056) (end 214.84077816487033 65.59221030361105) (angle 90) (layer Edge.Cuts) (width 0.15))
+(gr_arc (start 212.54038621087753 66.27645942110496) (end 214.85765441087753 65.65174512110497) (angle -1.4773305215072696) (layer Edge.Cuts) (width 0.15))
+(gr_line (start 214.85765447896958 65.65174520274806) (end 223.55197069804748 97.90179519999992) (angle 90) (layer Edge.Cuts) (width 0.15))
+(gr_arc (start 259.0322906159309 26.57192876815563) (end 257.31168261593086 24.89875566815563) (angle -27.63417621683314) (layer Edge.Cuts) (width 0.15))
+(gr_line (start 256.7318986351296 25.88767970361117) (end 244.9218302351296 65.59221030361117) (angle 90) (layer Edge.Cuts) (width 0.15))
+(gr_arc (start 247.22222218912225 66.27645942110564) (end 244.92183018912226 65.59221032110564) (angle -1.4773305215072696) (layer Edge.Cuts) (width 0.15))
+(gr_line (start 244.9049539210302 65.65174520274874) (end 236.21063770195244 97.90179520000004) (angle 90) (layer Edge.Cuts) (width 0.15))
+(gr_line (start 236.21063770195244 97.90179519999998) (end 223.55197069804748 97.90179519999998) (angle 90) (layer Edge.Cuts) (width 0.15))
+(gr_circle (center 213.8813042 30.901795199999988) (end 214.98130419999998 30.901795199999988) (layer Edge.Cuts) (width 0.15))
+(gr_circle (center 245.8813042 30.901795199999988) (end 246.98130419999998 30.901795199999988) (layer Edge.Cuts) (width 0.15))
+(gr_circle (center 224.8813042 83.90179519999998) (end 225.98130419999998 83.90179519999998) (layer Edge.Cuts) (width 0.15))
+(gr_circle (center 234.8813042 83.90179519999998) (end 235.98130419999998 83.90179519999998) (layer Edge.Cuts) (width 0.15))
+
+)
+

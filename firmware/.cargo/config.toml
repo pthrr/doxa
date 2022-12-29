@@ -1,0 +1,13 @@
+[registry]
+global-min-publish-age = "7 days"
+
+[target.thumbv6m-none-eabi]
+runner = "picotool load --update --verify --execute -t elf"
+rustflags = [
+    "-C", "link-arg=--nmagic",
+    "-C", "link-arg=-Tlink.x",
+    "-C", "link-arg=-Tlink-rp.x",
+]
+
+[build]
+target = "thumbv6m-none-eabi"

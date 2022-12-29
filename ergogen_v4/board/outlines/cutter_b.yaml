@@ -1,0 +1,52 @@
+models:
+    export:
+        models:
+            a:
+                models: {}
+                origin:
+                    - 0
+                    - 0
+            b:
+                paths:
+                    ShapeLine1:
+                        type: line
+                        origin:
+                            - 189.8813042
+                            - -157.90179519999998
+                        end:
+                            - 269.8813042
+                            - -157.90179519999998
+                    ShapeLine2:
+                        type: line
+                        origin:
+                            - 269.8813042
+                            - -157.90179519999998
+                        end:
+                            - 269.8813042
+                            - -97.90179519999998
+                    ShapeLine3:
+                        type: line
+                        origin:
+                            - 269.8813042
+                            - -97.90179519999998
+                        end:
+                            - 189.8813042
+                            - -97.90179519999998
+                    ShapeLine4:
+                        type: line
+                        origin:
+                            - 189.8813042
+                            - -97.90179519999998
+                        end:
+                            - 189.8813042
+                            - -157.90179519999998
+                origin:
+                    - 0
+                    - 0
+        origin:
+            - 0
+            - 0
+units: mm
+origin:
+    - 0
+    - 0

@@ -1,0 +1,92 @@
+version: "3"
+
+includes:
+  ergogen:
+    taskfile: ./ergogen_v4
+    dir: ./ergogen_v4
+  pcb:
+    taskfile: ./pcb
+    dir: ./pcb
+  case:
+    taskfile: ./case
+    dir: ./case
+  rest:
+    taskfile: ./rest
+    dir: ./rest
+  examples:
+    taskfile: ./examples
+    dir: ./examples
+  firmware:
+    taskfile: ./firmware
+    dir: ./firmware
+
+tasks:
+  default:
+    desc: List all tasks
+    silent: true
+    cmds:
+      - task --list-all
+
+  build:
+    desc: Build every folder; case and rest use the results of the ones before
+    cmds:
+      - task: ergogen:build
+      - task: case:build
+      - task: rest:build
+      - task: examples:build
+      - task: firmware:build
+
+  render:
+    desc: Redraw the pictures of every folder
+    cmds:
+      - task: ergogen:render
+      - task: pcb:render
+      - task: case:render
+      - task: rest:render
+      - task: examples:render
+      - task: firmware:render
+
+  lint:
+    desc: Check types and lints in every folder
+    cmds:
+      - task: ergogen:lint
+      - task: case:lint
+      - task: pcb:lint
+      - task: firmware:lint
+
+  format:
+    desc: Format every file the format checks cover
+    cmds:
+      - biome format --write .
+      - git ls-files -z '*.md' | xargs -0 prettier --write
+      - task: firmware:format
+
+  format:check:
+    desc: Check the formatting format writes
+    cmds:
+      - biome format .
+      - git ls-files -z '*.md' | xargs -0 prettier --check
+      - task: firmware:format:check
+
+  pre:
+    desc: Lint, build, test and check the formatting of every folder (pre-commit)
+    cmds:
+      - task: lint
+      - task: build
+      - task: firmware:test:integration
+      - task: firmware:test:system
+      - task: format:check
+
+  test:
+    desc: Rerun pre on every change
+    cmds:
+      # The builds write into these folders, which Git does not ignore
+      - >-
+        watchexec --restart --ignore 'ergogen_v4/board/**' --ignore '*/build/**' --ignore '*/render/**'
+        -- task pre
+
+  update:
+    desc: Bump the flake inputs, packages and crates to their newest versions, majors included
+    cmds:
+      - task: ergogen:update
+      - task: firmware:update

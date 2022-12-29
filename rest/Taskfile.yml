@@ -1,0 +1,94 @@
+version: "3"
+
+includes:
+  case:
+    taskfile: ../case
+    dir: ../case
+    internal: true
+
+tasks:
+  default:
+    desc: List all tasks
+    silent: true
+    cmds:
+      - task --list-all
+
+  build:
+    desc: Write the parts left and right to build/, as .stl for milling and .3mf for a test print
+    deps:
+      - case:hinge
+    sources:
+      - model/rest.scad
+      - ../case/model/case.scad
+      - ../case/build/hinge.scad
+      - ../ergogen_v4/board/outlines/*.dxf
+    generates:
+      - build/left.3mf
+      - build/left.stl
+      - build/right.3mf
+      - build/right.stl
+    cmds:
+      - mkdir -p build
+      - for: [left, right]
+        cmd: openscad --hardwarnings -D 'part="{{.ITEM}}"' --export-format=binstl -o build/{{.ITEM}}.stl model/rest.scad
+      - for: [left, right]
+        cmd: openscad --hardwarnings -D 'part="{{.ITEM}}"' -o build/{{.ITEM}}.3mf model/rest.scad
+
+  open:
+    desc: Open the palm rest in OpenSCAD
+    deps:
+      - case:hinge
+    cmds:
+      - openscad model/rest.scad
+
+  render:
+    desc: Draw render/rest.png, the palm rests in front of the case, and render/left.png, one from close up
+    deps:
+      - case:hinge
+    sources:
+      - model/rest.scad
+      - ../case/model/case.scad
+      - ../case/build/hinge.scad
+      - ../ergogen_v4/board/outlines/*.dxf
+    generates:
+      - render/rest.png
+      - render/left.png
+    cmds:
+      - mkdir -p render
+      - >-
+        openscad --hardwarnings --imgsize=2000,1200 --camera=0,-120,20,48,0,0,560
+        -o render/rest.png model/rest.scad
+      - >-
+        openscad --hardwarnings -D 'part="left"' --imgsize=2000,1200 --camera=-72,-165,22,52,0,-38,380
+        -o render/left.png model/rest.scad
+
+  format:
+    desc: Format the Markdown, YAML and script files
+    cmds:
+      - biome format --write .
+      - prettier --write '**/*.md'
+
+  format:check:
+    desc: Check the formatting format writes
+    cmds:
+      - biome format .
+      - prettier --check '**/*.md'
+
+  pre:
+    desc: Build and check the formatting
+    cmds:
+      - task: build
+      - task: format:check
+
+  test:
+    desc: Rerun pre whenever the palm rest, the case or Ergogen's outlines change
+    cmds:
+      - >-
+        watchexec --restart --watch model --watch ../case/model --watch ../case/scripts
+        --watch ../ergogen_v4/board
+        -- task pre
+
+  update:
+    desc: Bump the flake inputs, the only dependencies of this folder
+    cmds:
+      - nix flake update --flake ..
