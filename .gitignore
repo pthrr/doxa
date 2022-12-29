@@ -1,0 +1,7 @@
+.cache/
+.direnv/
+.task/
+result
+result-*
+
+node_modules/

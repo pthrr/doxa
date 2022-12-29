@@ -1,0 +1,10 @@
+# The 7-day cool-off: pnpm resolves only versions published at least 7 days
+# ago, transitive ones included.
+minimumReleaseAge: 10080
+
+# esbuild works without its build script.
+allowBuilds:
+  esbuild: false
+
+patchedDependencies:
+  rp2040js: patches/rp2040js.patch

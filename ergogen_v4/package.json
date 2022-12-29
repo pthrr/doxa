@@ -1,0 +1,18 @@
+{
+  "name": "doxa-ergogen",
+  "private": true,
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "onFail": "error"
+    }
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/node": "^26.6.12",
+    "ergogen": "4.3.0",
+    "makerjs": "^0.19.2",
+    "typescript": "^7.0.2",
+    "yaml": "^2.9.1"
+  }
+}

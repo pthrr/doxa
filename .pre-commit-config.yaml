@@ -1,0 +1,24 @@
+# Generated files, boards that KiCad writes and patches stay as their program wrote them
+exclude: ^(ergogen_v4/board/|case/build/|rest/build/|examples/build/|pcb/.*\.kicad_pcb$|.*\.patch$)
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: mixed-line-ending
+      - id: check-yaml
+      - id: check-json
+      - id: check-toml
+      - id: check-xml
+      - id: check-added-large-files
+      - id: check-merge-conflict
+  - repo: local
+    hooks:
+      - id: task-pre
+        name: task pre
+        # Git's variables point at the commit in progress and would mislead the Git calls of Nix
+        entry: env -u GIT_INDEX_FILE -u GIT_DIR -u GIT_WORK_TREE nix develop -c task pre
+        language: system
+        pass_filenames: false
+        always_run: true

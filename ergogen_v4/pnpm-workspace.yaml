@@ -1,0 +1,7 @@
+# The 7-day cool-off: pnpm resolves only versions published at least 7 days
+# ago, transitive ones included.
+minimumReleaseAge: 10080
+
+# Ergogen loads two of its packages (hull, kle-serial) from GitHub instead of
+# the registry, which pnpm blocks by default. The lockfile pins their commits.
+blockExoticSubdeps: false

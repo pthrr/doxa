@@ -1,0 +1,3380 @@
+
+
+(kicad_pcb (version 20171130) (host pcbnew 5.1.6)
+
+  (page A3)
+  (title_block
+    (title "pcb_l")
+    (rev "v1.0.0")
+    (company "Unknown")
+  )
+
+  (general
+    (thickness 1.6)
+  )
+
+  (layers
+    (0 F.Cu signal)
+    (31 B.Cu signal)
+    (32 B.Adhes user)
+    (33 F.Adhes user)
+    (34 B.Paste user)
+    (35 F.Paste user)
+    (36 B.SilkS user)
+    (37 F.SilkS user)
+    (38 B.Mask user)
+    (39 F.Mask user)
+    (40 Dwgs.User user)
+    (41 Cmts.User user)
+    (42 Eco1.User user)
+    (43 Eco2.User user)
+    (44 Edge.Cuts user)
+    (45 Margin user)
+    (46 B.CrtYd user)
+    (47 F.CrtYd user)
+    (48 B.Fab user)
+    (49 F.Fab user)
+  )
+
+  (setup
+    (last_trace_width 0.25)
+    (trace_clearance 0.2)
+    (zone_clearance 0.508)
+    (zone_45_only no)
+    (trace_min 0.2)
+    (via_size 0.8)
+    (via_drill 0.4)
+    (via_min_size 0.4)
+    (via_min_drill 0.3)
+    (uvia_size 0.3)
+    (uvia_drill 0.1)
+    (uvias_allowed no)
+    (uvia_min_size 0.2)
+    (uvia_min_drill 0.1)
+    (edge_width 0.05)
+    (segment_width 0.2)
+    (pcb_text_width 0.3)
+    (pcb_text_size 1.5 1.5)
+    (mod_edge_width 0.12)
+    (mod_text_size 1 1)
+    (mod_text_width 0.15)
+    (pad_size 1.524 1.524)
+    (pad_drill 0.762)
+    (pad_to_mask_clearance 0.05)
+    (aux_axis_origin 0 0)
+    (visible_elements FFFFFF7F)
+    (pcbplotparams
+      (layerselection 0x010fc_ffffffff)
+      (usegerberextensions false)
+      (usegerberattributes true)
+      (usegerberadvancedattributes true)
+      (creategerberjobfile true)
+      (excludeedgelayer true)
+      (linewidth 0.100000)
+      (plotframeref false)
+      (viasonmask false)
+      (mode 1)
+      (useauxorigin false)
+      (hpglpennumber 1)
+      (hpglpenspeed 20)
+      (hpglpendiameter 15.000000)
+      (psnegative false)
+      (psa4output false)
+      (plotreference true)
+      (plotvalue true)
+      (plotinvisibletext false)
+      (padsonsilk false)
+      (subtractmaskfromsilk false)
+      (outputformat 1)
+      (mirror false)
+      (drillshape 1)
+      (scaleselection 1)
+      (outputdirectory ""))
+  )
+
+  (net 0 "")
+(net 1 "GPIO12")
+(net 2 "outer_mod")
+(net 3 "outer_bottom")
+(net 4 "outer_home")
+(net 5 "outer_top")
+(net 6 "outer_num")
+(net 7 "GPIO11")
+(net 8 "pinky_mod")
+(net 9 "pinky_bottom")
+(net 10 "pinky_home")
+(net 11 "pinky_top")
+(net 12 "pinky_num")
+(net 13 "GPIO10")
+(net 14 "ring_mod")
+(net 15 "ring_bottom")
+(net 16 "ring_home")
+(net 17 "ring_top")
+(net 18 "ring_num")
+(net 19 "GPIO9")
+(net 20 "middle_mod")
+(net 21 "middle_bottom")
+(net 22 "middle_home")
+(net 23 "middle_top")
+(net 24 "middle_num")
+(net 25 "GPIO8")
+(net 26 "index_mod")
+(net 27 "index_bottom")
+(net 28 "index_home")
+(net 29 "index_top")
+(net 30 "index_num")
+(net 31 "GPIO13")
+(net 32 "inner_mod")
+(net 33 "inner_bottom")
+(net 34 "inner_home")
+(net 35 "GPIO14")
+(net 36 "near_thumb")
+(net 37 "GPIO6")
+(net 38 "GPIO5")
+(net 39 "GPIO4")
+(net 40 "GPIO3")
+(net 41 "GPIO2")
+(net 42 "GPIO7")
+(net 43 "LED")
+(net 44 "light_outer_mod")
+(net 45 "light_outer_bottom")
+(net 46 "light_outer_home")
+(net 47 "light_outer_top")
+(net 48 "light_outer_num")
+(net 49 "light_pinky_mod")
+(net 50 "light_pinky_bottom")
+(net 51 "light_pinky_home")
+(net 52 "light_pinky_top")
+(net 53 "light_pinky_num")
+(net 54 "light_ring_mod")
+(net 55 "light_ring_bottom")
+(net 56 "light_ring_home")
+(net 57 "light_ring_top")
+(net 58 "light_ring_num")
+(net 59 "light_middle_mod")
+(net 60 "light_middle_bottom")
+(net 61 "light_middle_home")
+(net 62 "light_middle_top")
+(net 63 "light_middle_num")
+(net 64 "light_index_mod")
+(net 65 "light_index_bottom")
+(net 66 "light_index_home")
+(net 67 "light_index_top")
+(net 68 "light_index_num")
+(net 69 "light_inner_mod")
+(net 70 "light_inner_bottom")
+(net 71 "light_inner_home")
+(net 72 "light_near_thumb")
+(net 73 "5V")
+
+  (net_class Default "This is the default net class."
+    (clearance 0.2)
+    (trace_width 0.25)
+    (via_dia 0.8)
+    (via_drill 0.4)
+    (uvia_dia 0.3)
+    (uvia_drill 0.1)
+    (add_net "")
+(add_net "GPIO12")
+(add_net "outer_mod")
+(add_net "outer_bottom")
+(add_net "outer_home")
+(add_net "outer_top")
+(add_net "outer_num")
+(add_net "GPIO11")
+(add_net "pinky_mod")
+(add_net "pinky_bottom")
+(add_net "pinky_home")
+(add_net "pinky_top")
+(add_net "pinky_num")
+(add_net "GPIO10")
+(add_net "ring_mod")
+(add_net "ring_bottom")
+(add_net "ring_home")
+(add_net "ring_top")
+(add_net "ring_num")
+(add_net "GPIO9")
+(add_net "middle_mod")
+(add_net "middle_bottom")
+(add_net "middle_home")
+(add_net "middle_top")
+(add_net "middle_num")
+(add_net "GPIO8")
+(add_net "index_mod")
+(add_net "index_bottom")
+(add_net "index_home")
+(add_net "index_top")
+(add_net "index_num")
+(add_net "GPIO13")
+(add_net "inner_mod")
+(add_net "inner_bottom")
+(add_net "inner_home")
+(add_net "GPIO14")
+(add_net "near_thumb")
+(add_net "GPIO6")
+(add_net "GPIO5")
+(add_net "GPIO4")
+(add_net "GPIO3")
+(add_net "GPIO2")
+(add_net "GPIO7")
+(add_net "LED")
+(add_net "light_outer_mod")
+(add_net "light_outer_bottom")
+(add_net "light_outer_home")
+(add_net "light_outer_top")
+(add_net "light_outer_num")
+(add_net "light_pinky_mod")
+(add_net "light_pinky_bottom")
+(add_net "light_pinky_home")
+(add_net "light_pinky_top")
+(add_net "light_pinky_num")
+(add_net "light_ring_mod")
+(add_net "light_ring_bottom")
+(add_net "light_ring_home")
+(add_net "light_ring_top")
+(add_net "light_ring_num")
+(add_net "light_middle_mod")
+(add_net "light_middle_bottom")
+(add_net "light_middle_home")
+(add_net "light_middle_top")
+(add_net "light_middle_num")
+(add_net "light_index_mod")
+(add_net "light_index_bottom")
+(add_net "light_index_home")
+(add_net "light_index_top")
+(add_net "light_index_num")
+(add_net "light_inner_mod")
+(add_net "light_inner_bottom")
+(add_net "light_inner_home")
+(add_net "light_near_thumb")
+(add_net "5V")
+  )
+
+  
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 100 100 -10)
+
+      
+      (fp_text reference "S1" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 1 "GPIO12"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 2 "outer_mod"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 103.3079978 81.2394123 -10)
+
+      
+      (fp_text reference "S2" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 1 "GPIO12"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 3 "outer_bottom"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 106.61599559999999 62.478824599999996 -10)
+
+      
+      (fp_text reference "S3" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 1 "GPIO12"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 4 "outer_home"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 109.92399339999999 43.718236899999994 -10)
+
+      
+      (fp_text reference "S4" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 1 "GPIO12"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 5 "outer_top"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 113.23199119999998 24.957649199999995 -10)
+
+      
+      (fp_text reference "S5" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 1 "GPIO12"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 6 "outer_num"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 119.1078841 101.3383823 -10)
+
+      
+      (fp_text reference "S6" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 7 "GPIO11"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 8 "pinky_mod"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 122.4158819 82.5777946 -10)
+
+      
+      (fp_text reference "S7" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 7 "GPIO11"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 9 "pinky_bottom"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 125.7238797 63.8172069 -10)
+
+      
+      (fp_text reference "S8" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 7 "GPIO11"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 10 "pinky_home"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 129.0318775 45.0566192 -10)
+
+      
+      (fp_text reference "S9" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 7 "GPIO11"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 11 "pinky_top"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 132.33987530000002 26.2960315 -10)
+
+      
+      (fp_text reference "S10" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 7 "GPIO11"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 12 "pinky_num"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 138.2157681 102.6767646 -10)
+
+      
+      (fp_text reference "S11" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 13 "GPIO10"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 14 "ring_mod"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 141.5237659 83.9161769 -10)
+
+      
+      (fp_text reference "S12" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 13 "GPIO10"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 15 "ring_bottom"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 144.8317637 65.1555892 -10)
+
+      
+      (fp_text reference "S13" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 13 "GPIO10"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 16 "ring_home"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 148.13976150000002 46.39500149999999 -10)
+
+      
+      (fp_text reference "S14" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 13 "GPIO10"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 17 "ring_top"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 151.44775930000003 27.634413799999994 -10)
+
+      
+      (fp_text reference "S15" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 13 "GPIO10"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 18 "ring_num"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 157.3236522 104.0151468 -10)
+
+      
+      (fp_text reference "S16" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 19 "GPIO9"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 20 "middle_mod"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 160.63165 85.2545591 -10)
+
+      
+      (fp_text reference "S17" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 19 "GPIO9"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 21 "middle_bottom"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 163.93964780000002 66.49397139999999 -10)
+
+      
+      (fp_text reference "S18" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 19 "GPIO9"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 22 "middle_home"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 167.24764560000003 47.73338369999999 -10)
+
+      
+      (fp_text reference "S19" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 19 "GPIO9"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 23 "middle_top"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 170.55564340000004 28.972795999999992 -10)
+
+      
+      (fp_text reference "S20" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 19 "GPIO9"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 24 "middle_num"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 175.7369435 109.2927601 -10)
+
+      
+      (fp_text reference "S21" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 25 "GPIO8"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 26 "index_mod"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 179.0449413 90.5321724 -10)
+
+      
+      (fp_text reference "S22" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 25 "GPIO8"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 27 "index_bottom"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 182.35293910000001 71.77158469999999 -10)
+
+      
+      (fp_text reference "S23" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 25 "GPIO8"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 28 "index_home"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 185.66093690000002 53.01099699999999 -10)
+
+      
+      (fp_text reference "S24" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 25 "GPIO8"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 29 "index_top"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 188.96893470000003 34.25040929999999 -10)
+
+      
+      (fp_text reference "S25" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 25 "GPIO8"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 30 "index_num"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 194.4975312 112.6007579 -10)
+
+      
+      (fp_text reference "S26" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 31 "GPIO13"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 32 "inner_mod"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 197.805529 93.8401702 -10)
+
+      
+      (fp_text reference "S27" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 31 "GPIO13"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 33 "inner_bottom"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 201.11352680000002 75.0795825 -10)
+
+      
+      (fp_text reference "S28" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 31 "GPIO13"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 34 "inner_home"))
+          )
+        
+
+        
+      (module MX (layer F.Cu) (tedit 5DD4F656)
+      (at 215.5938042 121.99342379999999 -38)
+
+      
+      (fp_text reference "S29" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+      (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+      
+      (fp_line (start -7 -6) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -6 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -6 -7) (end -7 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -7 7) (end -7 6) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 6) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 6 -7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 6 7) (end 7 7) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 7 -7) (end 7 -6) (layer Dwgs.User) (width 0.15))
+    
+      
+      (pad "" np_thru_hole circle (at 0 0) (size 3.9878 3.9878) (drill 3.9878) (layers *.Cu *.Mask))
+
+      
+      (pad "" np_thru_hole circle (at 5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      (pad "" np_thru_hole circle (at -5.08 0) (size 1.7018 1.7018) (drill 1.7018) (layers *.Cu *.Mask))
+      
+        
+      
+      (fp_line (start -9.5 -9.5) (end 9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 -9.5) (end 9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start 9.5 9.5) (end -9.5 9.5) (layer Dwgs.User) (width 0.15))
+      (fp_line (start -9.5 9.5) (end -9.5 -9.5) (layer Dwgs.User) (width 0.15))
+      
+        
+            
+            (pad 1 thru_hole circle (at 2.54 -5.08) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 35 "GPIO14"))
+            (pad 2 thru_hole circle (at -3.81 -2.54) (size 2.286 2.286) (drill 1.4986) (layers *.Cu *.Mask) (net 36 "near_thumb"))
+          )
+        
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 98.5239905 108.3708659 -10)
+        (attr smd)
+        (fp_text reference "D1" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 37 "GPIO6"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 2 "outer_mod"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 101.83198829999999 89.6102782 -10)
+        (attr smd)
+        (fp_text reference "D2" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 38 "GPIO5"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 3 "outer_bottom"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 105.13998609999999 70.8496905 -10)
+        (attr smd)
+        (fp_text reference "D3" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 39 "GPIO4"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 4 "outer_home"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 108.44798389999998 52.08910279999999 -10)
+        (attr smd)
+        (fp_text reference "D4" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 40 "GPIO3"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 5 "outer_top"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 111.75598169999998 33.3285151 -10)
+        (attr smd)
+        (fp_text reference "D5" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 41 "GPIO2"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 6 "outer_num"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 117.6318746 109.7092482 -10)
+        (attr smd)
+        (fp_text reference "D6" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 37 "GPIO6"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 8 "pinky_mod"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 120.9398724 90.9486605 -10)
+        (attr smd)
+        (fp_text reference "D7" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 38 "GPIO5"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 9 "pinky_bottom"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 124.2478702 72.1880728 -10)
+        (attr smd)
+        (fp_text reference "D8" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 39 "GPIO4"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 10 "pinky_home"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 127.555868 53.4274851 -10)
+        (attr smd)
+        (fp_text reference "D9" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 40 "GPIO3"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 11 "pinky_top"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 130.8638658 34.6668974 -10)
+        (attr smd)
+        (fp_text reference "D10" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 41 "GPIO2"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 12 "pinky_num"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 136.7397586 111.0476305 -10)
+        (attr smd)
+        (fp_text reference "D11" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 37 "GPIO6"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 14 "ring_mod"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 140.0477564 92.2870428 -10)
+        (attr smd)
+        (fp_text reference "D12" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 38 "GPIO5"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 15 "ring_bottom"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 143.3557542 73.52645509999999 -10)
+        (attr smd)
+        (fp_text reference "D13" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 39 "GPIO4"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 16 "ring_home"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 146.66375200000002 54.76586739999999 -10)
+        (attr smd)
+        (fp_text reference "D14" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 40 "GPIO3"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 17 "ring_top"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 149.97174980000003 36.005279699999996 -10)
+        (attr smd)
+        (fp_text reference "D15" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 41 "GPIO2"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 18 "ring_num"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 155.8476427 112.3860127 -10)
+        (attr smd)
+        (fp_text reference "D16" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 37 "GPIO6"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 20 "middle_mod"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 159.1556405 93.62542499999999 -10)
+        (attr smd)
+        (fp_text reference "D17" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 38 "GPIO5"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 21 "middle_bottom"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 162.4636383 74.86483729999999 -10)
+        (attr smd)
+        (fp_text reference "D18" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 39 "GPIO4"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 22 "middle_home"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 165.77163610000002 56.10424959999999 -10)
+        (attr smd)
+        (fp_text reference "D19" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 40 "GPIO3"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 23 "middle_top"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 169.07963390000003 37.343661899999994 -10)
+        (attr smd)
+        (fp_text reference "D20" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 41 "GPIO2"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 24 "middle_num"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 174.260934 117.663626 -10)
+        (attr smd)
+        (fp_text reference "D21" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 37 "GPIO6"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 26 "index_mod"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 177.5689318 98.90303829999999 -10)
+        (attr smd)
+        (fp_text reference "D22" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 38 "GPIO5"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 27 "index_bottom"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 180.8769296 80.14245059999999 -10)
+        (attr smd)
+        (fp_text reference "D23" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 39 "GPIO4"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 28 "index_home"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 184.18492740000002 61.38186289999999 -10)
+        (attr smd)
+        (fp_text reference "D24" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 40 "GPIO3"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 29 "index_top"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 187.49292520000003 42.621275199999985 -10)
+        (attr smd)
+        (fp_text reference "D25" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 41 "GPIO2"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 30 "index_num"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 193.0215217 120.9716238 -10)
+        (attr smd)
+        (fp_text reference "D26" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 37 "GPIO6"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 32 "inner_mod"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 196.3295195 102.2110361 -10)
+        (attr smd)
+        (fp_text reference "D27" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 38 "GPIO5"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 33 "inner_bottom"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 199.6375173 83.4504484 -10)
+        (attr smd)
+        (fp_text reference "D28" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 39 "GPIO4"))
+        (pad 2 smd rect (at 1.65 0 -10) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 34 "inner_home"))
+    )
+    
+
+    (module D_SOD-123 (layer B.Cu) (tedit 0)
+        (at 210.3606817 128.6915152 -38)
+        (attr smd)
+        (fp_text reference "D29" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "1N4148W C81598" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 0.75 0) (end 0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 -0.4) (end 0.35 0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start 0.35 0.4) (end -0.35 0) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end 0.35 -0.4) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 -0.55) (end -0.35 0.55) (layer B.SilkS) (width 0.15))
+        (fp_line (start -0.35 0) (end -0.75 0) (layer B.SilkS) (width 0.15))
+
+        (pad 1 smd rect (at -1.65 0 -38) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 42 "GPIO7"))
+        (pad 2 smd rect (at 1.65 0 -38) (size 0.9 1.2) (layers B.Cu B.Paste B.Mask) (net 36 "near_thumb"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 99.1178673 105.0028234 -10)
+        (attr smd)
+        (fp_text reference "LED1" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 44 "light_outer_mod"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 102.4258651 86.2422357 -10)
+        (attr smd)
+        (fp_text reference "LED2" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 45 "light_outer_bottom"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 105.73386289999999 67.48164799999999 -10)
+        (attr smd)
+        (fp_text reference "LED3" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 46 "light_outer_home"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 109.04186069999999 48.72106029999999 -10)
+        (attr smd)
+        (fp_text reference "LED4" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 47 "light_outer_top"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 112.34985849999998 29.960472599999996 -10)
+        (attr smd)
+        (fp_text reference "LED5" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 48 "light_outer_num"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 118.22575140000001 106.3412057 -10)
+        (attr smd)
+        (fp_text reference "LED6" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 49 "light_pinky_mod"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 121.5337492 87.580618 -10)
+        (attr smd)
+        (fp_text reference "LED7" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 50 "light_pinky_bottom"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 124.841747 68.8200303 -10)
+        (attr smd)
+        (fp_text reference "LED8" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 51 "light_pinky_home"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 128.1497448 50.0594426 -10)
+        (attr smd)
+        (fp_text reference "LED9" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 52 "light_pinky_top"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 131.45774260000002 31.298854900000002 -10)
+        (attr smd)
+        (fp_text reference "LED10" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 53 "light_pinky_num"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 137.3336354 107.679588 -10)
+        (attr smd)
+        (fp_text reference "LED11" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 54 "light_ring_mod"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 140.6416332 88.9190003 -10)
+        (attr smd)
+        (fp_text reference "LED12" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 55 "light_ring_bottom"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 143.949631 70.15841259999999 -10)
+        (attr smd)
+        (fp_text reference "LED13" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 56 "light_ring_home"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 147.25762880000002 51.39782489999999 -10)
+        (attr smd)
+        (fp_text reference "LED14" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 57 "light_ring_top"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 150.56562660000003 32.637237199999994 -10)
+        (attr smd)
+        (fp_text reference "LED15" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 58 "light_ring_num"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 156.4415195 109.0179702 -10)
+        (attr smd)
+        (fp_text reference "LED16" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 59 "light_middle_mod"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 159.7495173 90.25738249999999 -10)
+        (attr smd)
+        (fp_text reference "LED17" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 60 "light_middle_bottom"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 163.05751510000002 71.49679479999999 -10)
+        (attr smd)
+        (fp_text reference "LED18" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 61 "light_middle_home"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 166.36551290000003 52.73620709999999 -10)
+        (attr smd)
+        (fp_text reference "LED19" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 62 "light_middle_top"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 169.67351070000004 33.97561939999999 -10)
+        (attr smd)
+        (fp_text reference "LED20" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 63 "light_middle_num"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 174.8548108 114.29558349999999 -10)
+        (attr smd)
+        (fp_text reference "LED21" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 64 "light_index_mod"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 178.1628086 95.53499579999999 -10)
+        (attr smd)
+        (fp_text reference "LED22" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 65 "light_index_bottom"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 181.47080640000001 76.77440809999999 -10)
+        (attr smd)
+        (fp_text reference "LED23" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 66 "light_index_home"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 184.77880420000002 58.013820399999986 -10)
+        (attr smd)
+        (fp_text reference "LED24" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 67 "light_index_top"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 188.08680200000003 39.253232699999984 -10)
+        (attr smd)
+        (fp_text reference "LED25" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 68 "light_index_num"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 193.6153985 117.6035813 -10)
+        (attr smd)
+        (fp_text reference "LED26" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 69 "light_inner_mod"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 196.9233963 98.8429936 -10)
+        (attr smd)
+        (fp_text reference "LED27" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 70 "light_inner_bottom"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 200.23139410000002 80.0824059 -10)
+        (attr smd)
+        (fp_text reference "LED28" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -10) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 71 "light_inner_home"))
+    )
+    
+
+    (module LED_1206_ReverseMount (layer B.Cu) (tedit 0)
+        (at 212.4662439 125.99651839999999 -38)
+        (attr smd)
+        (fp_text reference "LED29" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "MHT151WDT C401114" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (fp_line (start 2.35 -1.2) (end -2.65 -1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 -1.2) (end -2.65 1.2) (layer B.SilkS) (width 0.15))
+        (fp_line (start -2.65 1.2) (end 2.35 1.2) (layer B.SilkS) (width 0.15))
+
+        (pad "" np_thru_hole circle (at 0 0) (size 2.1 2.1) (drill 2.1) (layers *.Cu *.Mask))
+        (pad 1 smd rect (at -1.825 0 -38) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 43 "LED"))
+        (pad 2 smd rect (at 1.825 0 -38) (size 1.05 1.3) (layers B.Cu B.Paste B.Mask) (net 72 "light_near_thumb"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 103.8759607 103.9328016 -10)
+        (attr smd)
+        (fp_text reference "R1" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 44 "light_outer_mod"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 107.18395849999999 85.1722139 -10)
+        (attr smd)
+        (fp_text reference "R2" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 45 "light_outer_bottom"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 110.49195629999998 66.4116262 -10)
+        (attr smd)
+        (fp_text reference "R3" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 46 "light_outer_home"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 113.79995409999998 47.65103849999999 -10)
+        (attr smd)
+        (fp_text reference "R4" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 47 "light_outer_top"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 117.10795189999997 28.890450799999996 -10)
+        (attr smd)
+        (fp_text reference "R5" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 48 "light_outer_num"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 122.9838448 105.27118390000001 -10)
+        (attr smd)
+        (fp_text reference "R6" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 49 "light_pinky_mod"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 126.2918426 86.51059620000001 -10)
+        (attr smd)
+        (fp_text reference "R7" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 50 "light_pinky_bottom"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 129.5998404 67.7500085 -10)
+        (attr smd)
+        (fp_text reference "R8" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 51 "light_pinky_home"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 132.90783820000001 48.9894208 -10)
+        (attr smd)
+        (fp_text reference "R9" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 52 "light_pinky_top"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 136.21583600000002 30.228833100000003 -10)
+        (attr smd)
+        (fp_text reference "R10" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 53 "light_pinky_num"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 142.0917288 106.6095662 -10)
+        (attr smd)
+        (fp_text reference "R11" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 54 "light_ring_mod"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 145.3997266 87.8489785 -10)
+        (attr smd)
+        (fp_text reference "R12" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 55 "light_ring_bottom"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 148.70772440000002 69.0883908 -10)
+        (attr smd)
+        (fp_text reference "R13" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 56 "light_ring_home"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 152.01572220000003 50.32780309999999 -10)
+        (attr smd)
+        (fp_text reference "R14" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 57 "light_ring_top"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 155.32372000000004 31.567215399999995 -10)
+        (attr smd)
+        (fp_text reference "R15" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 58 "light_ring_num"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 161.1996129 107.9479484 -10)
+        (attr smd)
+        (fp_text reference "R16" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 59 "light_middle_mod"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 164.50761070000001 89.1873607 -10)
+        (attr smd)
+        (fp_text reference "R17" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 60 "light_middle_bottom"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 167.81560850000002 70.426773 -10)
+        (attr smd)
+        (fp_text reference "R18" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 61 "light_middle_home"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 171.12360630000003 51.66618529999999 -10)
+        (attr smd)
+        (fp_text reference "R19" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 62 "light_middle_top"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 174.43160410000004 32.90559759999999 -10)
+        (attr smd)
+        (fp_text reference "R20" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 63 "light_middle_num"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 179.6129042 113.2255617 -10)
+        (attr smd)
+        (fp_text reference "R21" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 64 "light_index_mod"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 182.920902 94.464974 -10)
+        (attr smd)
+        (fp_text reference "R22" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 65 "light_index_bottom"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 186.22889980000002 75.7043863 -10)
+        (attr smd)
+        (fp_text reference "R23" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 66 "light_index_home"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 189.53689760000003 56.94379859999999 -10)
+        (attr smd)
+        (fp_text reference "R24" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 67 "light_index_top"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 192.84489540000004 38.183210899999985 -10)
+        (attr smd)
+        (fp_text reference "R25" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 68 "light_index_num"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 198.3734919 116.53355950000001 -10)
+        (attr smd)
+        (fp_text reference "R26" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 69 "light_inner_mod"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 201.68148970000001 97.77297180000001 -10)
+        (attr smd)
+        (fp_text reference "R27" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 70 "light_inner_bottom"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 204.98948750000002 79.0123841 -10)
+        (attr smd)
+        (fp_text reference "R28" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 71 "light_inner_home"))
+        (pad 2 smd rect (at 1 0 -10) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module R_0805 (layer B.Cu) (tedit 0)
+        (at 217.1697359 127.28553489999999 -38)
+        (attr smd)
+        (fp_text reference "R29" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+        (fp_text value "470R C17710" (at 0 0) (layer B.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror)))
+
+        (pad 1 smd rect (at -1 0 -38) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 72 "light_near_thumb"))
+        (pad 2 smd rect (at 1 0 -38) (size 1.2 1.4) (layers B.Cu B.Paste B.Mask) (net 73 "5V"))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 212.0684898 66.44372779999999 16.565051134003273)
+        (fp_text reference "W1" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 35 "GPIO14"))
+        
+        (fp_text user "14" (at -2.3 0 16.565051134003273) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+        (fp_text user "14" (at -2.3 0 16.565051134003273) (layer B.SilkS) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 211.35002830000002 64.02831619999999 16.565051134003273)
+        (fp_text reference "W2" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 31 "GPIO13"))
+        
+        (fp_text user "13" (at -2.3 0 16.565051134003273) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+        (fp_text user "13" (at -2.3 0 16.565051134003273) (layer B.SilkS) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 210.63156680000003 61.61290459999999 16.565051134003273)
+        (fp_text reference "W3" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 1 "GPIO12"))
+        
+        (fp_text user "12" (at -2.3 0 16.565051134003273) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+        (fp_text user "12" (at -2.3 0 16.565051134003273) (layer B.SilkS) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 209.91310530000004 59.197492999999994 16.565051134003273)
+        (fp_text reference "W4" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 7 "GPIO11"))
+        
+        (fp_text user "11" (at -2.3 0 16.565051134003273) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+        (fp_text user "11" (at -2.3 0 16.565051134003273) (layer B.SilkS) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 209.19464380000005 56.782081399999996 16.565051134003273)
+        (fp_text reference "W5" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 13 "GPIO10"))
+        
+        (fp_text user "10" (at -2.3 0 16.565051134003273) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+        (fp_text user "10" (at -2.3 0 16.565051134003273) (layer B.SilkS) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 208.47618230000006 54.3666698 16.565051134003273)
+        (fp_text reference "W6" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 19 "GPIO9"))
+        
+        (fp_text user "9" (at -2.3 0 16.565051134003273) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+        (fp_text user "9" (at -2.3 0 16.565051134003273) (layer B.SilkS) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 207.75772080000007 51.9512582 16.565051134003273)
+        (fp_text reference "W7" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 25 "GPIO8"))
+        
+        (fp_text user "8" (at -2.3 0 16.565051134003273) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+        (fp_text user "8" (at -2.3 0 16.565051134003273) (layer B.SilkS) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 207.03925930000008 49.5358466 16.565051134003273)
+        (fp_text reference "W8" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 42 "GPIO7"))
+        
+        (fp_text user "7" (at -2.3 0 16.565051134003273) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+        (fp_text user "7" (at -2.3 0 16.565051134003273) (layer B.SilkS) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 206.3207978000001 47.120435 16.565051134003273)
+        (fp_text reference "W9" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 37 "GPIO6"))
+        
+        (fp_text user "6" (at -2.3 0 16.565051134003273) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+        (fp_text user "6" (at -2.3 0 16.565051134003273) (layer B.SilkS) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 205.6023363000001 44.7050234 16.565051134003273)
+        (fp_text reference "W10" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 38 "GPIO5"))
+        
+        (fp_text user "5" (at -2.3 0 16.565051134003273) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+        (fp_text user "5" (at -2.3 0 16.565051134003273) (layer B.SilkS) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 204.88387480000011 42.2896118 16.565051134003273)
+        (fp_text reference "W11" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 39 "GPIO4"))
+        
+        (fp_text user "4" (at -2.3 0 16.565051134003273) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+        (fp_text user "4" (at -2.3 0 16.565051134003273) (layer B.SilkS) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 204.16541330000013 39.874200200000004 16.565051134003273)
+        (fp_text reference "W12" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 40 "GPIO3"))
+        
+        (fp_text user "3" (at -2.3 0 16.565051134003273) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+        (fp_text user "3" (at -2.3 0 16.565051134003273) (layer B.SilkS) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 203.44695180000014 37.458788600000005 16.565051134003273)
+        (fp_text reference "W13" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 41 "GPIO2"))
+        
+        (fp_text user "2" (at -2.3 0 16.565051134003273) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+        (fp_text user "2" (at -2.3 0 16.565051134003273) (layer B.SilkS) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 202.72849030000015 35.04337700000001 16.565051134003273)
+        (fp_text reference "W14" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 73 "5V"))
+        
+        (fp_text user "5V" (at -2.3 0 16.565051134003273) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+        (fp_text user "5V" (at -2.3 0 16.565051134003273) (layer B.SilkS) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
+    )
+    
+
+    (module Wire (layer F.Cu) (tedit 0)
+        (at 202.01002880000016 32.62796540000001 16.565051134003273)
+        (fp_text reference "W15" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+        (fp_text value "" (at 0 0) (layer F.SilkS) hide (effects (font (size 1.27 1.27) (thickness 0.15))))
+
+        (pad 1 thru_hole circle (at 0 0) (size 1.7 1.7) (drill 1) (layers *.Cu *.Mask) (net 43 "LED"))
+        
+        (fp_text user "LED" (at -2.3 0 16.565051134003273) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+        (fp_text user "LED" (at -2.3 0 16.565051134003273) (layer B.SilkS) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
+    )
+    
+
+    (gr_text "doxa ${TITLE} ${REVISION}" (at 214.5472608 96.7921892 -10) (layer F.SilkS) (effects (font (size 1 1) (thickness 0.15))))
+    
+  (gr_line (start 87.01690877304068 107.26093942768927) (end 103.565100385398 13.41148153840902) (angle 90) (layer Edge.Cuts) (width 0.15))
+(gr_line (start 105.7092658797192 11.76640942054642) (end 172.40475878288018 17.609554234191762) (angle 90) (layer Edge.Cuts) (width 0.15))
+(gr_line (start 172.70532797414194 17.659176806234107) (end 201.20543696663657 24.629182839436247) (angle 90) (layer Edge.Cuts) (width 0.15))
+(gr_line (start 202.64731106487034 26.001721203611055) (end 214.45737949167886 65.70625185656047) (angle 90) (layer Edge.Cuts) (width 0.15))
+(gr_line (start 214.47144307896957 65.75586420274806) (end 228.95237522224002 119.47035678826364) (angle 90) (layer Edge.Cuts) (width 0.15))
+(gr_line (start 228.7052052378327 121.07008353207902) (end 219.66744659294255 135.17268696721231) (angle 90) (layer Edge.Cuts) (width 0.15))
+(gr_line (start 216.7805161211279 135.69126822598975) (end 204.22941199379838 126.24055415684307) (angle 90) (layer Edge.Cuts) (width 0.15))
+(gr_line (start 203.37366478856745 125.86865143806347) (end 155.0323729372412 117.3447774113724) (angle 90) (layer Edge.Cuts) (width 0.15))
+(gr_line (start 154.91725835568988 117.3279157028572) (end 88.75434247470835 109.59471302211892) (angle 90) (layer Edge.Cuts) (width 0.15))
+(gr_arc (start 105.53471588841337 13.758777921308138) (end 105.70926588841337 11.766409421308138) (angle -85.00685806740846) (layer Edge.Cuts) (width 0.15))
+(gr_arc (start 172.23020879157437 19.60192273495345) (end 172.70532799157436 17.659176834953453) (angle -8.735691272563955) (layer Edge.Cuts) (width 0.15))
+(gr_arc (start 200.73031778406903 26.57192876815561) (end 202.64731108406903 26.00172116815561) (angle -59.69239741590009) (layer Edge.Cuts) (width 0.15))
+(gr_arc (start 212.54038621087753 66.27645942110496) (end 214.47144311087752 65.75586422110496) (angle -1.4773305215072696) (layer Edge.Cuts) (width 0.15))
+(gr_arc (start 227.02131835414795 119.99095200662055) (end 228.70520525414796 121.07008350662055) (angle -47.74180577769114) (layer Edge.Cuts) (width 0.15))
+(gr_arc (start 217.98355970925778 134.0935554417539) (end 216.78051610925777 135.6912682417539) (angle -94.32488210857491) (layer Edge.Cuts) (width 0.15))
+(gr_arc (start 203.02636840566848 127.83826694107887) (end 204.22941200566848 126.24055414107887) (angle -26.97896516365074) (layer Edge.Cuts) (width 0.15))
+(gr_arc (start 154.6850765543422 119.3143929143878) (end 155.0323729543422 117.34477741438779) (angle -3.333450357975991) (layer Edge.Cuts) (width 0.15))
+(gr_arc (start 88.98652427605604 107.60823581058833) (end 87.01690877605604 107.26093941058832) (angle -93.33345035797731) (layer Edge.Cuts) (width 0.15))
+(gr_circle (center 105.75309989999998 14.276685499999996) (end 106.85309989999998 14.276685499999996) (layer Edge.Cuts) (width 0.15))
+(gr_circle (center 89.3190363 107.4788913) (end 90.41903629999999 107.4788913) (layer Edge.Cuts) (width 0.15))
+(gr_circle (center 182.33455060000003 22.92632229999999) (end 183.43455060000002 22.92632229999999) (layer Edge.Cuts) (width 0.15))
+(gr_circle (center 201.97642249999998 123.2817216) (end 203.07642249999998 123.2817216) (layer Edge.Cuts) (width 0.15))
+(gr_circle (center 153.2992782 74.2897256) (end 154.3992782 74.2897256) (layer Edge.Cuts) (width 0.15))
+
+(segment (start 96.6889 96.8370) (end 95.2407 105.0503) (width 0.25) (layer B.Cu) (net 2))
+(segment (start 95.2407 105.0503) (end 96.0519 106.2087) (width 0.25) (layer B.Cu) (net 2))
+(segment (start 96.0519 106.2087) (end 99.7548 106.8617) (width 0.25) (layer B.Cu) (net 2))
+(segment (start 99.7548 106.8617) (end 100.3226 107.6726) (width 0.25) (layer B.Cu) (net 2))
+(segment (start 100.3226 107.6726) (end 100.1489 108.6574) (width 0.25) (layer B.Cu) (net 2))
+(segment (start 100.9151 105.3197) (end 102.8912 103.7592) (width 0.25) (layer B.Cu) (net 44))
+(via (at 96.9128 103.1112) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 96.9128 103.1112) (end 97.3206 104.6859) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 99.9969 78.0764) (end 98.5487 86.2897) (width 0.25) (layer B.Cu) (net 3))
+(segment (start 98.5487 86.2897) (end 99.3599 87.4482) (width 0.25) (layer B.Cu) (net 3))
+(segment (start 99.3599 87.4482) (end 103.0628 88.1011) (width 0.25) (layer B.Cu) (net 3))
+(segment (start 103.0628 88.1011) (end 103.6306 88.9120) (width 0.25) (layer B.Cu) (net 3))
+(segment (start 103.6306 88.9120) (end 103.4569 89.8968) (width 0.25) (layer B.Cu) (net 3))
+(segment (start 104.2231 86.5591) (end 106.1992 84.9986) (width 0.25) (layer B.Cu) (net 45))
+(via (at 100.2208 84.3506) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 100.2208 84.3506) (end 100.6286 85.9253) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 103.3049 59.3158) (end 101.8567 67.5291) (width 0.25) (layer B.Cu) (net 4))
+(segment (start 101.8567 67.5291) (end 102.6679 68.6876) (width 0.25) (layer B.Cu) (net 4))
+(segment (start 102.6679 68.6876) (end 106.3708 69.3405) (width 0.25) (layer B.Cu) (net 4))
+(segment (start 106.3708 69.3405) (end 106.9386 70.1514) (width 0.25) (layer B.Cu) (net 4))
+(segment (start 106.9386 70.1514) (end 106.7649 71.1362) (width 0.25) (layer B.Cu) (net 4))
+(segment (start 107.5311 67.7986) (end 109.5071 66.2380) (width 0.25) (layer B.Cu) (net 46))
+(via (at 103.5288 65.5900) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 103.5288 65.5900) (end 103.9366 67.1647) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 106.6129 40.5552) (end 105.1647 48.7685) (width 0.25) (layer B.Cu) (net 5))
+(segment (start 105.1647 48.7685) (end 105.9759 49.9270) (width 0.25) (layer B.Cu) (net 5))
+(segment (start 105.9759 49.9270) (end 109.6788 50.5799) (width 0.25) (layer B.Cu) (net 5))
+(segment (start 109.6788 50.5799) (end 110.2466 51.3908) (width 0.25) (layer B.Cu) (net 5))
+(segment (start 110.2466 51.3908) (end 110.0729 52.3756) (width 0.25) (layer B.Cu) (net 5))
+(segment (start 110.8391 49.0380) (end 112.8151 47.4774) (width 0.25) (layer B.Cu) (net 47))
+(via (at 106.8368 46.8294) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 106.8368 46.8294) (end 107.2446 48.4042) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 109.9209 21.7946) (end 108.4727 30.0079) (width 0.25) (layer B.Cu) (net 6))
+(segment (start 108.4727 30.0079) (end 109.2839 31.1664) (width 0.25) (layer B.Cu) (net 6))
+(segment (start 109.2839 31.1664) (end 112.9868 31.8193) (width 0.25) (layer B.Cu) (net 6))
+(segment (start 112.9868 31.8193) (end 113.5546 32.6302) (width 0.25) (layer B.Cu) (net 6))
+(segment (start 113.5546 32.6302) (end 113.3809 33.6150) (width 0.25) (layer B.Cu) (net 6))
+(segment (start 114.1471 30.2774) (end 116.1231 28.7168) (width 0.25) (layer B.Cu) (net 48))
+(via (at 110.1448 28.0688) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 110.1448 28.0688) (end 110.5526 29.6436) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 115.7968 98.1754) (end 114.3486 106.3887) (width 0.25) (layer B.Cu) (net 8))
+(segment (start 114.3486 106.3887) (end 115.1598 107.5471) (width 0.25) (layer B.Cu) (net 8))
+(segment (start 115.1598 107.5471) (end 118.8626 108.2000) (width 0.25) (layer B.Cu) (net 8))
+(segment (start 118.8626 108.2000) (end 119.4305 109.0110) (width 0.25) (layer B.Cu) (net 8))
+(segment (start 119.4305 109.0110) (end 119.2568 109.9958) (width 0.25) (layer B.Cu) (net 8))
+(segment (start 120.0230 106.6581) (end 121.9990 105.0975) (width 0.25) (layer B.Cu) (net 49))
+(via (at 116.0207 104.4496) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 116.0207 104.4496) (end 116.4285 106.0243) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 119.1048 79.4148) (end 117.6566 87.6281) (width 0.25) (layer B.Cu) (net 9))
+(segment (start 117.6566 87.6281) (end 118.4678 88.7865) (width 0.25) (layer B.Cu) (net 9))
+(segment (start 118.4678 88.7865) (end 122.1706 89.4395) (width 0.25) (layer B.Cu) (net 9))
+(segment (start 122.1706 89.4395) (end 122.7385 90.2504) (width 0.25) (layer B.Cu) (net 9))
+(segment (start 122.7385 90.2504) (end 122.5648 91.2352) (width 0.25) (layer B.Cu) (net 9))
+(segment (start 123.3310 87.8975) (end 125.3070 86.3369) (width 0.25) (layer B.Cu) (net 50))
+(via (at 119.3287 85.6890) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 119.3287 85.6890) (end 119.7365 87.2637) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 122.4128 60.6542) (end 120.9646 68.8675) (width 0.25) (layer B.Cu) (net 10))
+(segment (start 120.9646 68.8675) (end 121.7758 70.0259) (width 0.25) (layer B.Cu) (net 10))
+(segment (start 121.7758 70.0259) (end 125.4786 70.6789) (width 0.25) (layer B.Cu) (net 10))
+(segment (start 125.4786 70.6789) (end 126.0465 71.4898) (width 0.25) (layer B.Cu) (net 10))
+(segment (start 126.0465 71.4898) (end 125.8728 72.4746) (width 0.25) (layer B.Cu) (net 10))
+(segment (start 126.6390 69.1369) (end 128.6150 67.5764) (width 0.25) (layer B.Cu) (net 51))
+(via (at 122.6367 66.9284) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 122.6367 66.9284) (end 123.0445 68.5031) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 125.7208 41.8936) (end 124.2726 50.1069) (width 0.25) (layer B.Cu) (net 11))
+(segment (start 124.2726 50.1069) (end 125.0838 51.2654) (width 0.25) (layer B.Cu) (net 11))
+(segment (start 125.0838 51.2654) (end 128.7866 51.9183) (width 0.25) (layer B.Cu) (net 11))
+(segment (start 128.7866 51.9183) (end 129.3544 52.7292) (width 0.25) (layer B.Cu) (net 11))
+(segment (start 129.3544 52.7292) (end 129.1808 53.7140) (width 0.25) (layer B.Cu) (net 11))
+(segment (start 129.9470 50.3764) (end 131.9230 48.8158) (width 0.25) (layer B.Cu) (net 52))
+(via (at 125.9447 48.1678) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 125.9447 48.1678) (end 126.3525 49.7425) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 129.0288 23.1330) (end 127.5806 31.3463) (width 0.25) (layer B.Cu) (net 12))
+(segment (start 127.5806 31.3463) (end 128.3918 32.5048) (width 0.25) (layer B.Cu) (net 12))
+(segment (start 128.3918 32.5048) (end 132.0946 33.1577) (width 0.25) (layer B.Cu) (net 12))
+(segment (start 132.0946 33.1577) (end 132.6624 33.9686) (width 0.25) (layer B.Cu) (net 12))
+(segment (start 132.6624 33.9686) (end 132.4888 34.9534) (width 0.25) (layer B.Cu) (net 12))
+(segment (start 133.2550 31.6158) (end 135.2310 30.0552) (width 0.25) (layer B.Cu) (net 53))
+(via (at 129.2527 29.4072) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 129.2527 29.4072) (end 129.6605 30.9819) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 134.9047 99.5138) (end 133.4565 107.7271) (width 0.25) (layer B.Cu) (net 14))
+(segment (start 133.4565 107.7271) (end 134.2677 108.8855) (width 0.25) (layer B.Cu) (net 14))
+(segment (start 134.2677 108.8855) (end 137.9705 109.5384) (width 0.25) (layer B.Cu) (net 14))
+(segment (start 137.9705 109.5384) (end 138.5383 110.3493) (width 0.25) (layer B.Cu) (net 14))
+(segment (start 138.5383 110.3493) (end 138.3647 111.3341) (width 0.25) (layer B.Cu) (net 14))
+(segment (start 139.1309 107.9965) (end 141.1069 106.4359) (width 0.25) (layer B.Cu) (net 54))
+(via (at 135.1286 105.7880) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 135.1286 105.7880) (end 135.5364 107.3627) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 138.2127 80.7532) (end 136.7645 88.9665) (width 0.25) (layer B.Cu) (net 15))
+(segment (start 136.7645 88.9665) (end 137.5756 90.1249) (width 0.25) (layer B.Cu) (net 15))
+(segment (start 137.5756 90.1249) (end 141.2785 90.7778) (width 0.25) (layer B.Cu) (net 15))
+(segment (start 141.2785 90.7778) (end 141.8463 91.5888) (width 0.25) (layer B.Cu) (net 15))
+(segment (start 141.8463 91.5888) (end 141.6727 92.5736) (width 0.25) (layer B.Cu) (net 15))
+(segment (start 142.4389 89.2359) (end 144.4149 87.6753) (width 0.25) (layer B.Cu) (net 55))
+(via (at 138.4366 87.0274) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 138.4366 87.0274) (end 138.8444 88.6021) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 141.5207 61.9926) (end 140.0725 70.2059) (width 0.25) (layer B.Cu) (net 16))
+(segment (start 140.0725 70.2059) (end 140.8836 71.3643) (width 0.25) (layer B.Cu) (net 16))
+(segment (start 140.8836 71.3643) (end 144.5865 72.0172) (width 0.25) (layer B.Cu) (net 16))
+(segment (start 144.5865 72.0172) (end 145.1543 72.8282) (width 0.25) (layer B.Cu) (net 16))
+(segment (start 145.1543 72.8282) (end 144.9807 73.8130) (width 0.25) (layer B.Cu) (net 16))
+(segment (start 145.7469 70.4753) (end 147.7229 68.9147) (width 0.25) (layer B.Cu) (net 56))
+(via (at 141.7446 68.2668) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 141.7446 68.2668) (end 142.1524 69.8415) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 144.8287 43.2320) (end 143.3805 51.4453) (width 0.25) (layer B.Cu) (net 17))
+(segment (start 143.3805 51.4453) (end 144.1916 52.6037) (width 0.25) (layer B.Cu) (net 17))
+(segment (start 144.1916 52.6037) (end 147.8945 53.2567) (width 0.25) (layer B.Cu) (net 17))
+(segment (start 147.8945 53.2567) (end 148.4623 54.0676) (width 0.25) (layer B.Cu) (net 17))
+(segment (start 148.4623 54.0676) (end 148.2887 55.0524) (width 0.25) (layer B.Cu) (net 17))
+(segment (start 149.0549 51.7147) (end 151.0309 50.1542) (width 0.25) (layer B.Cu) (net 57))
+(via (at 145.0526 49.5062) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 145.0526 49.5062) (end 145.4604 51.0809) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 148.1367 24.4714) (end 146.6885 32.6847) (width 0.25) (layer B.Cu) (net 18))
+(segment (start 146.6885 32.6847) (end 147.4996 33.8432) (width 0.25) (layer B.Cu) (net 18))
+(segment (start 147.4996 33.8432) (end 151.2025 34.4961) (width 0.25) (layer B.Cu) (net 18))
+(segment (start 151.2025 34.4961) (end 151.7703 35.3070) (width 0.25) (layer B.Cu) (net 18))
+(segment (start 151.7703 35.3070) (end 151.5967 36.2918) (width 0.25) (layer B.Cu) (net 18))
+(segment (start 152.3629 32.9541) (end 154.3389 31.3936) (width 0.25) (layer B.Cu) (net 58))
+(via (at 148.3606 30.7456) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 148.3606 30.7456) (end 148.7684 32.3203) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 154.0126 100.8521) (end 152.5644 109.0654) (width 0.25) (layer B.Cu) (net 20))
+(segment (start 152.5644 109.0654) (end 153.3755 110.2239) (width 0.25) (layer B.Cu) (net 20))
+(segment (start 153.3755 110.2239) (end 157.0784 110.8768) (width 0.25) (layer B.Cu) (net 20))
+(segment (start 157.0784 110.8768) (end 157.6462 111.6877) (width 0.25) (layer B.Cu) (net 20))
+(segment (start 157.6462 111.6877) (end 157.4726 112.6725) (width 0.25) (layer B.Cu) (net 20))
+(segment (start 158.2388 109.3349) (end 160.2148 107.7743) (width 0.25) (layer B.Cu) (net 59))
+(via (at 154.2365 107.1263) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 154.2365 107.1263) (end 154.6442 108.7011) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 157.3206 82.0915) (end 155.8724 90.3048) (width 0.25) (layer B.Cu) (net 21))
+(segment (start 155.8724 90.3048) (end 156.6835 91.4633) (width 0.25) (layer B.Cu) (net 21))
+(segment (start 156.6835 91.4633) (end 160.3864 92.1162) (width 0.25) (layer B.Cu) (net 21))
+(segment (start 160.3864 92.1162) (end 160.9542 92.9271) (width 0.25) (layer B.Cu) (net 21))
+(segment (start 160.9542 92.9271) (end 160.7806 93.9119) (width 0.25) (layer B.Cu) (net 21))
+(segment (start 161.5468 90.5743) (end 163.5228 89.0137) (width 0.25) (layer B.Cu) (net 60))
+(via (at 157.5445 88.3657) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 157.5445 88.3657) (end 157.9522 89.9405) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 160.6286 63.3310) (end 159.1804 71.5443) (width 0.25) (layer B.Cu) (net 22))
+(segment (start 159.1804 71.5443) (end 159.9915 72.7027) (width 0.25) (layer B.Cu) (net 22))
+(segment (start 159.9915 72.7027) (end 163.6944 73.3556) (width 0.25) (layer B.Cu) (net 22))
+(segment (start 163.6944 73.3556) (end 164.2622 74.1665) (width 0.25) (layer B.Cu) (net 22))
+(segment (start 164.2622 74.1665) (end 164.0886 75.1514) (width 0.25) (layer B.Cu) (net 22))
+(segment (start 164.8548 71.8137) (end 166.8308 70.2531) (width 0.25) (layer B.Cu) (net 61))
+(via (at 160.8525 69.6052) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 160.8525 69.6052) (end 161.2602 71.1799) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 163.9366 44.5704) (end 162.4884 52.7837) (width 0.25) (layer B.Cu) (net 23))
+(segment (start 162.4884 52.7837) (end 163.2995 53.9421) (width 0.25) (layer B.Cu) (net 23))
+(segment (start 163.2995 53.9421) (end 167.0024 54.5950) (width 0.25) (layer B.Cu) (net 23))
+(segment (start 167.0024 54.5950) (end 167.5702 55.4060) (width 0.25) (layer B.Cu) (net 23))
+(segment (start 167.5702 55.4060) (end 167.3966 56.3908) (width 0.25) (layer B.Cu) (net 23))
+(segment (start 168.1628 53.0531) (end 170.1388 51.4925) (width 0.25) (layer B.Cu) (net 62))
+(via (at 164.1605 50.8446) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 164.1605 50.8446) (end 164.5682 52.4193) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 167.2446 25.8098) (end 165.7964 34.0231) (width 0.25) (layer B.Cu) (net 24))
+(segment (start 165.7964 34.0231) (end 166.6075 35.1815) (width 0.25) (layer B.Cu) (net 24))
+(segment (start 166.6075 35.1815) (end 170.3104 35.8345) (width 0.25) (layer B.Cu) (net 24))
+(segment (start 170.3104 35.8345) (end 170.8782 36.6454) (width 0.25) (layer B.Cu) (net 24))
+(segment (start 170.8782 36.6454) (end 170.7046 37.6302) (width 0.25) (layer B.Cu) (net 24))
+(segment (start 171.4708 34.2925) (end 173.4468 32.7319) (width 0.25) (layer B.Cu) (net 63))
+(via (at 167.4685 32.0840) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 167.4685 32.0840) (end 167.8762 33.6587) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 172.4259 106.1297) (end 170.9777 114.3430) (width 0.25) (layer B.Cu) (net 26))
+(segment (start 170.9777 114.3430) (end 171.7888 115.5015) (width 0.25) (layer B.Cu) (net 26))
+(segment (start 171.7888 115.5015) (end 175.4917 116.1544) (width 0.25) (layer B.Cu) (net 26))
+(segment (start 175.4917 116.1544) (end 176.0595 116.9653) (width 0.25) (layer B.Cu) (net 26))
+(segment (start 176.0595 116.9653) (end 175.8859 117.9501) (width 0.25) (layer B.Cu) (net 26))
+(segment (start 176.6521 114.6125) (end 178.6281 113.0519) (width 0.25) (layer B.Cu) (net 64))
+(via (at 172.6498 112.4039) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 172.6498 112.4039) (end 173.0575 113.9787) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 175.7339 87.3692) (end 174.2857 95.5825) (width 0.25) (layer B.Cu) (net 27))
+(segment (start 174.2857 95.5825) (end 175.0968 96.7409) (width 0.25) (layer B.Cu) (net 27))
+(segment (start 175.0968 96.7409) (end 178.7997 97.3938) (width 0.25) (layer B.Cu) (net 27))
+(segment (start 178.7997 97.3938) (end 179.3675 98.2048) (width 0.25) (layer B.Cu) (net 27))
+(segment (start 179.3675 98.2048) (end 179.1939 99.1896) (width 0.25) (layer B.Cu) (net 27))
+(segment (start 179.9601 95.8519) (end 181.9361 94.2913) (width 0.25) (layer B.Cu) (net 65))
+(via (at 175.9578 93.6434) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 175.9578 93.6434) (end 176.3655 95.2181) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 179.0419 68.6086) (end 177.5937 76.8219) (width 0.25) (layer B.Cu) (net 28))
+(segment (start 177.5937 76.8219) (end 178.4048 77.9803) (width 0.25) (layer B.Cu) (net 28))
+(segment (start 178.4048 77.9803) (end 182.1077 78.6332) (width 0.25) (layer B.Cu) (net 28))
+(segment (start 182.1077 78.6332) (end 182.6755 79.4442) (width 0.25) (layer B.Cu) (net 28))
+(segment (start 182.6755 79.4442) (end 182.5019 80.4290) (width 0.25) (layer B.Cu) (net 28))
+(segment (start 183.2681 77.0913) (end 185.2441 75.5307) (width 0.25) (layer B.Cu) (net 66))
+(via (at 179.2658 74.8828) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 179.2658 74.8828) (end 179.6735 76.4575) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 182.3499 49.8480) (end 180.9017 58.0613) (width 0.25) (layer B.Cu) (net 29))
+(segment (start 180.9017 58.0613) (end 181.7128 59.2197) (width 0.25) (layer B.Cu) (net 29))
+(segment (start 181.7128 59.2197) (end 185.4157 59.8727) (width 0.25) (layer B.Cu) (net 29))
+(segment (start 185.4157 59.8727) (end 185.9835 60.6836) (width 0.25) (layer B.Cu) (net 29))
+(segment (start 185.9835 60.6836) (end 185.8099 61.6684) (width 0.25) (layer B.Cu) (net 29))
+(segment (start 186.5761 58.3307) (end 188.5521 56.7702) (width 0.25) (layer B.Cu) (net 67))
+(via (at 182.5738 56.1222) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 182.5738 56.1222) (end 182.9815 57.6969) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 185.6579 31.0874) (end 184.2097 39.3007) (width 0.25) (layer B.Cu) (net 30))
+(segment (start 184.2097 39.3007) (end 185.0208 40.4592) (width 0.25) (layer B.Cu) (net 30))
+(segment (start 185.0208 40.4592) (end 188.7237 41.1121) (width 0.25) (layer B.Cu) (net 30))
+(segment (start 188.7237 41.1121) (end 189.2915 41.9230) (width 0.25) (layer B.Cu) (net 30))
+(segment (start 189.2915 41.9230) (end 189.1179 42.9078) (width 0.25) (layer B.Cu) (net 30))
+(segment (start 189.8841 39.5701) (end 191.8601 38.0096) (width 0.25) (layer B.Cu) (net 68))
+(via (at 185.8818 37.3616) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 185.8818 37.3616) (end 186.2895 38.9363) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 191.1865 109.4377) (end 189.7383 117.6510) (width 0.25) (layer B.Cu) (net 32))
+(segment (start 189.7383 117.6510) (end 190.5494 118.8095) (width 0.25) (layer B.Cu) (net 32))
+(segment (start 190.5494 118.8095) (end 194.2523 119.4624) (width 0.25) (layer B.Cu) (net 32))
+(segment (start 194.2523 119.4624) (end 194.8201 120.2733) (width 0.25) (layer B.Cu) (net 32))
+(segment (start 194.8201 120.2733) (end 194.6465 121.2581) (width 0.25) (layer B.Cu) (net 32))
+(segment (start 195.4127 117.9205) (end 197.3887 116.3599) (width 0.25) (layer B.Cu) (net 69))
+(via (at 191.4104 115.7119) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 191.4104 115.7119) (end 191.8181 117.2867) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 194.4945 90.6772) (end 193.0463 98.8905) (width 0.25) (layer B.Cu) (net 33))
+(segment (start 193.0463 98.8905) (end 193.8574 100.0489) (width 0.25) (layer B.Cu) (net 33))
+(segment (start 193.8574 100.0489) (end 197.5603 100.7018) (width 0.25) (layer B.Cu) (net 33))
+(segment (start 197.5603 100.7018) (end 198.1281 101.5127) (width 0.25) (layer B.Cu) (net 33))
+(segment (start 198.1281 101.5127) (end 197.9545 102.4976) (width 0.25) (layer B.Cu) (net 33))
+(segment (start 198.7207 99.1599) (end 200.6967 97.5993) (width 0.25) (layer B.Cu) (net 70))
+(via (at 194.7184 96.9514) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 194.7184 96.9514) (end 195.1261 98.5261) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 197.8025 71.9166) (end 196.3542 80.1299) (width 0.25) (layer B.Cu) (net 34))
+(segment (start 196.3542 80.1299) (end 197.1654 81.2883) (width 0.25) (layer B.Cu) (net 34))
+(segment (start 197.1654 81.2883) (end 200.8683 81.9412) (width 0.25) (layer B.Cu) (net 34))
+(segment (start 200.8683 81.9412) (end 201.4361 82.7522) (width 0.25) (layer B.Cu) (net 34))
+(segment (start 201.4361 82.7522) (end 201.2625 83.7370) (width 0.25) (layer B.Cu) (net 34))
+(segment (start 202.0287 80.3993) (end 204.0047 78.8387) (width 0.25) (layer B.Cu) (net 71))
+(via (at 198.0264 78.1908) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 198.0264 78.1908) (end 198.4341 79.7655) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 214.1553 117.6462) (end 209.0206 124.2182) (width 0.25) (layer B.Cu) (net 36))
+(segment (start 209.0206 124.2182) (end 209.1930 125.6219) (width 0.25) (layer B.Cu) (net 36))
+(segment (start 209.1930 125.6219) (end 212.1559 127.9368) (width 0.25) (layer B.Cu) (net 36))
+(segment (start 212.1559 127.9368) (end 212.2766 128.9193) (width 0.25) (layer B.Cu) (net 36))
+(segment (start 212.2766 128.9193) (end 211.6609 129.7074) (width 0.25) (layer B.Cu) (net 36))
+(segment (start 213.9044 127.1201) (end 216.3817 126.6699) (width 0.25) (layer B.Cu) (net 72))
+(via (at 211.4074 123.2911) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 43))
+(segment (start 211.4074 123.2911) (end 211.0281 124.8729) (width 0.25) (layer B.Cu) (net 43))
+(segment (start 116.6155 20.3959) (end 113.3075 39.1565) (width 0.25) (layer F.Cu) (net 1))
+(segment (start 113.3075 39.1565) (end 109.9995 57.9171) (width 0.25) (layer F.Cu) (net 1))
+(segment (start 109.9995 57.9171) (end 106.6915 76.6777) (width 0.25) (layer F.Cu) (net 1))
+(segment (start 106.6915 76.6777) (end 103.3835 95.4382) (width 0.25) (layer F.Cu) (net 1))
+(segment (start 106.3041 27.3916) (end 93.0721 102.4340) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 106.3041 27.3916) (end 110.1448 28.0688) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 102.9961 46.1522) (end 106.8368 46.8294) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 99.6881 64.9128) (end 103.5288 65.5900) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 96.3801 83.6734) (end 100.2208 84.3506) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 93.0721 102.4340) (end 96.9128 103.1112) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 135.7234 21.7343) (end 132.4154 40.4949) (width 0.25) (layer F.Cu) (net 7))
+(segment (start 132.4154 40.4949) (end 129.1074 59.2554) (width 0.25) (layer F.Cu) (net 7))
+(segment (start 129.1074 59.2554) (end 125.7994 78.0160) (width 0.25) (layer F.Cu) (net 7))
+(segment (start 125.7994 78.0160) (end 122.4914 96.7766) (width 0.25) (layer F.Cu) (net 7))
+(segment (start 125.4120 28.7300) (end 112.1800 103.7723) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 125.4120 28.7300) (end 129.2527 29.4072) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 122.1040 47.4906) (end 125.9447 48.1678) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 118.7960 66.2512) (end 122.6367 66.9284) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 115.4880 85.0118) (end 119.3287 85.6890) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 112.1800 103.7723) (end 116.0207 104.4496) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 154.8313 23.0727) (end 151.5233 41.8332) (width 0.25) (layer F.Cu) (net 13))
+(segment (start 151.5233 41.8332) (end 148.2153 60.5938) (width 0.25) (layer F.Cu) (net 13))
+(segment (start 148.2153 60.5938) (end 144.9073 79.3544) (width 0.25) (layer F.Cu) (net 13))
+(segment (start 144.9073 79.3544) (end 141.5993 98.1150) (width 0.25) (layer F.Cu) (net 13))
+(segment (start 144.5199 30.0684) (end 131.2879 105.1107) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 144.5199 30.0684) (end 148.3606 30.7456) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 141.2119 48.8290) (end 145.0526 49.5062) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 137.9039 67.5895) (end 141.7446 68.2668) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 134.5959 86.3501) (end 138.4366 87.0274) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 131.2879 105.1107) (end 135.1286 105.7880) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 173.9392 24.4110) (end 170.6312 43.1716) (width 0.25) (layer F.Cu) (net 19))
+(segment (start 170.6312 43.1716) (end 167.3232 61.9322) (width 0.25) (layer F.Cu) (net 19))
+(segment (start 167.3232 61.9322) (end 164.0152 80.6928) (width 0.25) (layer F.Cu) (net 19))
+(segment (start 164.0152 80.6928) (end 160.7072 99.4534) (width 0.25) (layer F.Cu) (net 19))
+(segment (start 163.6277 31.4068) (end 150.3957 106.4491) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 163.6277 31.4068) (end 167.4685 32.0840) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 160.3197 50.1673) (end 164.1605 50.8446) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 157.0117 68.9279) (end 160.8525 69.6052) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 153.7037 87.6885) (end 157.5445 88.3657) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 150.3957 106.4491) (end 154.2365 107.1263) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 192.3525 29.6887) (end 189.0445 48.4492) (width 0.25) (layer F.Cu) (net 25))
+(segment (start 189.0445 48.4492) (end 185.7365 67.2098) (width 0.25) (layer F.Cu) (net 25))
+(segment (start 185.7365 67.2098) (end 182.4285 85.9704) (width 0.25) (layer F.Cu) (net 25))
+(segment (start 182.4285 85.9704) (end 179.1205 104.7310) (width 0.25) (layer F.Cu) (net 25))
+(segment (start 182.0410 36.6844) (end 168.8090 111.7267) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 182.0410 36.6844) (end 185.8818 37.3616) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 178.7330 55.4450) (end 182.5738 56.1222) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 175.4250 74.2055) (end 179.2658 74.8828) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 172.1170 92.9661) (end 175.9578 93.6434) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 168.8090 111.7267) (end 172.6498 112.4039) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 204.4971 70.5178) (end 201.1891 89.2784) (width 0.25) (layer F.Cu) (net 31))
+(segment (start 201.1891 89.2784) (end 197.8811 108.0390) (width 0.25) (layer F.Cu) (net 31))
+(segment (start 194.1856 77.5135) (end 187.5696 115.0347) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 194.1856 77.5135) (end 198.0264 78.1908) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 190.8776 96.2741) (end 194.7184 96.9514) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 187.5696 115.0347) (end 191.4104 115.7119) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 110.1310 33.0420) (end 109.9400 34.1253) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 109.9400 34.1253) (end 119.9358 35.8878) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 119.9358 35.8878) (end 122.2527 34.2655) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 122.2527 34.2655) (end 129.0479 35.4637) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 129.2389 34.3804) (end 129.0479 35.4637) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 129.0479 35.4637) (end 139.0437 37.2262) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 139.0437 37.2262) (end 141.3606 35.6039) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 141.3606 35.6039) (end 148.1558 36.8020) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 148.3468 35.7188) (end 148.1558 36.8020) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 148.1558 36.8020) (end 158.1516 38.5646) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 158.1516 38.5646) (end 160.4685 36.9423) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 160.4685 36.9423) (end 167.2637 38.1404) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 167.4547 37.0571) (end 167.2637 38.1404) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 167.2637 38.1404) (end 177.2595 39.9030) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 177.2595 39.9030) (end 178.8818 42.2199) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 178.8818 42.2199) (end 185.6770 43.4180) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 185.8680 42.3348) (end 185.6770 43.4180) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 185.6770 43.4180) (end 193.0736 44.7223) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 193.0736 44.7223) (end 203.4470 37.4588) (width 0.25) (layer B.Cu) (net 41))
+(segment (start 106.8231 51.8026) (end 106.6320 52.8859) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 106.6320 52.8859) (end 116.6278 54.6484) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 116.6278 54.6484) (end 118.9447 53.0261) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 118.9447 53.0261) (end 125.7399 54.2243) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 125.9309 53.1410) (end 125.7399 54.2243) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 125.7399 54.2243) (end 135.7357 55.9868) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 135.7357 55.9868) (end 138.0526 54.3645) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 138.0526 54.3645) (end 144.8478 55.5626) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 145.0388 54.4793) (end 144.8478 55.5626) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 144.8478 55.5626) (end 154.8436 57.3252) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 154.8436 57.3252) (end 157.1605 55.7028) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 157.1605 55.7028) (end 163.9557 56.9010) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 164.1467 55.8177) (end 163.9557 56.9010) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 163.9557 56.9010) (end 173.9515 58.6635) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 173.9515 58.6635) (end 175.5738 60.9805) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 175.5738 60.9805) (end 182.3690 62.1786) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 182.5600 61.0953) (end 182.3690 62.1786) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 182.3690 62.1786) (end 189.9028 63.5070) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 189.9028 63.5070) (end 191.0612 62.6959) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 191.0612 62.6959) (end 193.8063 47.1277) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 193.8063 47.1277) (end 204.1654 39.8742) (width 0.25) (layer B.Cu) (net 40))
+(segment (start 103.5151 70.5632) (end 103.3240 71.6465) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 103.3240 71.6465) (end 113.3198 73.4090) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 113.3198 73.4090) (end 115.6368 71.7867) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 115.6368 71.7867) (end 122.4319 72.9848) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 122.6229 71.9016) (end 122.4319 72.9848) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 122.4319 72.9848) (end 132.7232 74.7995) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 132.7232 74.7995) (end 134.3450 73.6638) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 134.3450 73.6638) (end 141.4356 74.9141) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 141.7308 73.2399) (end 141.4356 74.9141) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 141.4356 74.9141) (end 156.3048 77.5359) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 156.3048 77.5359) (end 159.3168 75.4269) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 159.3168 75.4269) (end 160.6477 75.6616) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 160.8387 74.5783) (end 160.6477 75.6616) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 160.6477 75.6616) (end 170.6435 77.4241) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 170.6435 77.4241) (end 172.2658 79.7410) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 172.2658 79.7410) (end 179.0610 80.9392) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 179.2520 79.8559) (end 179.0610 80.9392) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 179.0610 80.9392) (end 190.0416 82.8754) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 190.0416 82.8754) (end 197.8216 84.2472) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 198.0126 83.1639) (end 197.8216 84.2472) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 197.8216 84.2472) (end 204.9614 85.5062) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 204.9614 85.5062) (end 206.1199 84.6950) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 206.1199 84.6950) (end 208.8982 68.9385) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 208.8982 68.9385) (end 202.3587 46.9531) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 202.3587 46.9531) (end 204.8839 42.2896) (width 0.25) (layer B.Cu) (net 39))
+(segment (start 100.2071 89.3238) (end 100.0160 90.4070) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 100.0160 90.4070) (end 110.0118 92.1696) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 110.0118 92.1696) (end 112.3288 90.5473) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 112.3288 90.5473) (end 119.1239 91.7454) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 119.3149 90.6621) (end 119.1239 91.7454) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 119.1239 91.7454) (end 129.1197 93.5080) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 129.1197 93.5080) (end 131.4366 91.8856) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 131.4366 91.8856) (end 138.2318 93.0838) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 138.4228 92.0005) (end 138.2318 93.0838) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 138.2318 93.0838) (end 148.2276 94.8463) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 148.2276 94.8463) (end 150.5445 93.2240) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 150.5445 93.2240) (end 157.3397 94.4222) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 157.5307 93.3389) (end 157.3397 94.4222) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 157.3397 94.4222) (end 167.3355 96.1847) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 167.3355 96.1847) (end 168.9578 98.5016) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 168.9578 98.5016) (end 175.7530 99.6998) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 175.9440 98.6165) (end 175.7530 99.6998) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 175.7530 99.6998) (end 186.7336 101.6360) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 186.7336 101.6360) (end 194.5136 103.0078) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 194.7046 101.9245) (end 194.5136 103.0078) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 194.5136 103.0078) (end 202.3920 104.3970) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 202.3920 104.3970) (end 203.5505 103.5858) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 203.5505 103.5858) (end 209.6675 68.8944) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 209.6675 68.8944) (end 203.5822 48.4358) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 203.5822 48.4358) (end 205.6023 44.7050) (width 0.25) (layer B.Cu) (net 38))
+(segment (start 96.8991 108.0843) (end 96.7080 109.1676) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 96.7080 109.1676) (end 106.7038 110.9302) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 106.7038 110.9302) (end 109.0208 109.3078) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 109.0208 109.3078) (end 115.8159 110.5060) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 116.0069 109.4227) (end 115.8159 110.5060) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 115.8159 110.5060) (end 125.8117 112.2685) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 125.8117 112.2685) (end 128.1286 110.6462) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 128.1286 110.6462) (end 134.9238 111.8444) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 135.1148 110.7611) (end 134.9238 111.8444) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 134.9238 111.8444) (end 144.9196 113.6069) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 144.9196 113.6069) (end 147.2365 111.9846) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 147.2365 111.9846) (end 154.0317 113.1828) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 154.2227 112.0995) (end 154.0317 113.1828) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 154.0317 113.1828) (end 164.0275 114.9453) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 164.0275 114.9453) (end 165.6498 117.2622) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 165.6498 117.2622) (end 172.4450 118.4604) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 172.6360 117.3771) (end 172.4450 118.4604) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 172.4450 118.4604) (end 183.4256 120.3966) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 183.4256 120.3966) (end 191.2056 121.7684) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 191.3966 120.6851) (end 191.2056 121.7684) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 191.2056 121.7684) (end 197.7545 122.9232) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 197.7545 122.9232) (end 201.3458 120.4086) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 201.3458 120.4086) (end 210.4369 68.8503) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 210.4369 68.8503) (end 204.8057 49.9185) (width 0.25) (layer B.Cu) (net 37))
+(segment (start 204.8057 49.9185) (end 206.3208 47.1204) (width 0.25) (layer B.Cu) (net 37))
+(via (at 194.4255 65.2692) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 1))
+(segment (start 109.9995 57.9171) (end 114.2858 54.9158) (width 0.25) (layer B.Cu) (net 1))
+(segment (start 114.2858 54.9158) (end 116.7848 55.3564) (width 0.25) (layer B.Cu) (net 1))
+(segment (start 116.7848 55.3564) (end 119.1017 53.7341) (width 0.25) (layer B.Cu) (net 1))
+(segment (start 119.1017 53.7341) (end 135.8927 56.6948) (width 0.25) (layer B.Cu) (net 1))
+(segment (start 135.8927 56.6948) (end 138.2096 55.0725) (width 0.25) (layer B.Cu) (net 1))
+(segment (start 138.2096 55.0725) (end 155.0006 58.0332) (width 0.25) (layer B.Cu) (net 1))
+(segment (start 155.0006 58.0332) (end 157.3175 56.4109) (width 0.25) (layer B.Cu) (net 1))
+(segment (start 157.3175 56.4109) (end 173.5618 59.2752) (width 0.25) (layer B.Cu) (net 1))
+(segment (start 173.5618 59.2752) (end 175.1842 61.5921) (width 0.25) (layer B.Cu) (net 1))
+(segment (start 175.1842 61.5921) (end 194.1984 64.9448) (width 0.25) (layer B.Cu) (net 1))
+(segment (start 194.1984 64.9448) (end 194.4255 65.2692) (width 0.25) (layer B.Cu) (net 1))
+(segment (start 194.4255 65.2692) (end 201.8568 60.0657) (width 0.25) (layer F.Cu) (net 1))
+(segment (start 201.8568 60.0657) (end 210.6316 61.6129) (width 0.25) (layer F.Cu) (net 1))
+(via (at 192.4675 65.6043) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 7))
+(segment (start 129.1074 59.2554) (end 132.6175 56.7976) (width 0.25) (layer B.Cu) (net 7))
+(segment (start 132.6175 56.7976) (end 136.0496 57.4028) (width 0.25) (layer B.Cu) (net 7))
+(segment (start 136.0496 57.4028) (end 138.3666 55.7805) (width 0.25) (layer B.Cu) (net 7))
+(segment (start 138.3666 55.7805) (end 155.1575 58.7412) (width 0.25) (layer B.Cu) (net 7))
+(segment (start 155.1575 58.7412) (end 157.4744 57.1189) (width 0.25) (layer B.Cu) (net 7))
+(segment (start 157.4744 57.1189) (end 173.1722 59.8868) (width 0.25) (layer B.Cu) (net 7))
+(segment (start 173.1722 59.8868) (end 174.7945 62.2037) (width 0.25) (layer B.Cu) (net 7))
+(segment (start 174.7945 62.2037) (end 192.2404 65.2799) (width 0.25) (layer B.Cu) (net 7))
+(segment (start 192.2404 65.2799) (end 192.4675 65.6043) (width 0.25) (layer B.Cu) (net 7))
+(segment (start 192.4675 65.6043) (end 203.2862 58.0290) (width 0.25) (layer F.Cu) (net 7))
+(segment (start 203.2862 58.0290) (end 209.9131 59.1975) (width 0.25) (layer F.Cu) (net 7))
+(via (at 190.5096 65.9394) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 13))
+(segment (start 148.2153 60.5938) (end 150.9493 58.6795) (width 0.25) (layer B.Cu) (net 13))
+(segment (start 150.9493 58.6795) (end 155.3145 59.4492) (width 0.25) (layer B.Cu) (net 13))
+(segment (start 155.3145 59.4492) (end 157.6314 57.8269) (width 0.25) (layer B.Cu) (net 13))
+(segment (start 157.6314 57.8269) (end 172.7825 60.4984) (width 0.25) (layer B.Cu) (net 13))
+(segment (start 172.7825 60.4984) (end 174.4049 62.8153) (width 0.25) (layer B.Cu) (net 13))
+(segment (start 174.4049 62.8153) (end 190.2825 65.6150) (width 0.25) (layer B.Cu) (net 13))
+(segment (start 190.2825 65.6150) (end 190.5096 65.9394) (width 0.25) (layer B.Cu) (net 13))
+(segment (start 190.5096 65.9394) (end 204.7155 55.9923) (width 0.25) (layer F.Cu) (net 13))
+(segment (start 204.7155 55.9923) (end 209.1946 56.7821) (width 0.25) (layer F.Cu) (net 13))
+(via (at 188.5517 66.2745) (size 0.8) (drill 0.4) (layers F.Cu B.Cu) (net 19))
+(segment (start 167.3232 61.9322) (end 169.2810 60.5614) (width 0.25) (layer B.Cu) (net 19))
+(segment (start 169.2810 60.5614) (end 172.3929 61.1101) (width 0.25) (layer B.Cu) (net 19))
+(segment (start 172.3929 61.1101) (end 174.0152 63.4270) (width 0.25) (layer B.Cu) (net 19))
+(segment (start 174.0152 63.4270) (end 188.3246 65.9501) (width 0.25) (layer B.Cu) (net 19))
+(segment (start 188.3246 65.9501) (end 188.5517 66.2745) (width 0.25) (layer B.Cu) (net 19))
+(segment (start 188.5517 66.2745) (end 206.1449 53.9556) (width 0.25) (layer F.Cu) (net 19))
+(segment (start 206.1449 53.9556) (end 208.4762 54.3667) (width 0.25) (layer F.Cu) (net 19))
+(segment (start 185.7365 67.2098) (end 207.5742 51.9189) (width 0.25) (layer F.Cu) (net 25))
+(segment (start 207.5742 51.9189) (end 207.7577 51.9513) (width 0.25) (layer F.Cu) (net 25))
+(segment (start 204.4971 70.5178) (end 204.8372 68.5886) (width 0.25) (layer F.Cu) (net 31))
+(segment (start 204.8372 68.5886) (end 211.3500 64.0283) (width 0.25) (layer F.Cu) (net 31))
+(segment (start 220.7229 119.5541) (end 225.8965 112.9323) (width 0.25) (layer F.Cu) (net 35))
+(segment (start 225.8965 112.9323) (end 212.0685 66.4437) (width 0.25) (layer F.Cu) (net 35))
+(segment (start 209.0605 127.6757) (end 205.6326 124.9975) (width 0.25) (layer B.Cu) (net 42))
+(segment (start 205.6326 124.9975) (end 205.4603 123.5939) (width 0.25) (layer B.Cu) (net 42))
+(segment (start 205.4603 123.5939) (end 202.3327 119.1305) (width 0.25) (layer B.Cu) (net 42))
+(segment (start 202.3327 119.1305) (end 211.2062 68.8061) (width 0.25) (layer B.Cu) (net 42))
+(segment (start 211.2062 68.8061) (end 206.0292 51.4012) (width 0.25) (layer B.Cu) (net 42))
+(segment (start 206.0292 51.4012) (end 207.0393 49.5358) (width 0.25) (layer B.Cu) (net 42))
+(segment (start 96.9128 103.1112) (end 107.7457 105.0213) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 107.7457 105.0213) (end 110.0626 103.3990) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 110.0626 103.3990) (end 112.1800 103.7723) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 116.0207 104.4496) (end 126.8536 106.3597) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 126.8536 106.3597) (end 129.1705 104.7374) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 129.1705 104.7374) (end 131.2879 105.1107) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 135.1286 105.7880) (end 145.9615 107.6981) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 145.9615 107.6981) (end 148.2784 106.0758) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 148.2784 106.0758) (end 150.3957 106.4491) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 154.2365 107.1263) (end 165.0694 109.0365) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 165.0694 109.0365) (end 166.6917 111.3534) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 166.6917 111.3534) (end 168.8090 111.7267) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 172.6498 112.4039) (end 184.4675 114.4877) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 184.4675 114.4877) (end 187.5696 115.0347) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 191.4104 115.7119) (end 208.1696 118.6670) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 208.1696 118.6670) (end 211.4074 123.2911) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 182.0410 36.6844) (end 183.7081 27.2302) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 183.7081 27.2302) (end 184.8665 26.4191) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 184.8665 26.4191) (end 199.4649 28.9931) (width 0.25) (layer F.Cu) (net 43))
+(segment (start 199.4649 28.9931) (end 202.0100 32.6280) (width 0.25) (layer F.Cu) (net 43))
+(zone (net 73) (net_name "5V") (layer B.Cu) (tstamp 0) (hatch edge 0.508)
+  (connect_pads (clearance 0.4)) (min_thickness 0.25)
+  (fill yes (arc_segments 32) (thermal_gap 0.25) (thermal_bridge_width 0.4))
+  (polygon (pts (xy 87.0169 107.2609) (xy 103.5651 13.4115) (xy 105.7093 11.7664) (xy 172.4048 17.6096) (xy 172.7053 17.6592) (xy 201.2054 24.6292) (xy 202.6473 26.0017) (xy 214.4574 65.7063) (xy 214.4714 65.7559) (xy 228.9524 119.4704) (xy 228.7052 121.0701) (xy 219.6674 135.1727) (xy 216.7805 135.6913) (xy 204.2294 126.2406) (xy 203.3737 125.8687) (xy 155.0324 117.3448) (xy 154.9173 117.3279) (xy 88.7543 109.5947))))
+)
+

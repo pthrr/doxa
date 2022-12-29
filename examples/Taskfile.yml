@@ -1,0 +1,86 @@
+version: "3"
+
+tasks:
+  default:
+    desc: List all tasks
+    silent: true
+    cmds:
+      - task --list-all
+
+  build:
+    desc: Write every version of the examples to build/, 3D-printable, as .3mf and .stl
+    vars:
+      MODELS: { sh: cd model && ls *_v*.scad }
+    cmds:
+      - for: { var: MODELS }
+        task: build:model
+        vars: { MODEL: '{{trimSuffix ".scad" .ITEM}}' }
+
+  # Each version is built on its own, because OpenSCAD writes slightly different files every time
+  build:model:
+    internal: true
+    label: build:{{.MODEL}}
+    sources:
+      - "model/{{.MODEL}}.scad"
+    generates:
+      - build/{{.MODEL}}.3mf
+      - build/{{.MODEL}}.stl
+    cmds:
+      - mkdir -p build
+      - openscad --hardwarnings --export-format=binstl -o build/{{.MODEL}}.stl model/{{.MODEL}}.scad
+      - openscad --hardwarnings -o build/{{.MODEL}}.3mf model/{{.MODEL}}.scad
+
+  open:
+    desc: Open every version of the examples in OpenSCAD
+    cmds:
+      - openscad model/*_v*.scad
+
+  render:
+    desc: Draw a picture of every version of the examples to render/
+    vars:
+      MODELS: { sh: cd model && ls *_v*.scad }
+    cmds:
+      - for: { var: MODELS }
+        task: render:model
+        vars: { MODEL: '{{trimSuffix ".scad" .ITEM}}' }
+
+  render:model:
+    internal: true
+    label: render:{{.MODEL}}
+    sources:
+      - "model/{{.MODEL}}.scad"
+    generates:
+      - render/{{.MODEL}}.png
+    cmds:
+      - mkdir -p render
+      - >-
+        openscad --hardwarnings --imgsize=1600,1000 --camera=0,-8,11,48,0,25,170
+        -o render/{{.MODEL}}.png model/{{.MODEL}}.scad
+
+  format:
+    desc: Format the Markdown, YAML and script files
+    cmds:
+      - biome format --write .
+      - prettier --write '**/*.md'
+
+  format:check:
+    desc: Check the formatting format writes
+    cmds:
+      - biome format .
+      - prettier --check '**/*.md'
+
+  pre:
+    desc: Build and check the formatting
+    cmds:
+      - task: build
+      - task: format:check
+
+  test:
+    desc: Rerun pre whenever an example changes
+    cmds:
+      - watchexec --restart --watch model -- task pre
+
+  update:
+    desc: Bump the flake inputs, the only dependencies of this folder
+    cmds:
+      - nix flake update --flake ..
